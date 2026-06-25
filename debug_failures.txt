@@ -1,0 +1,18 @@
+
+
+=== Failed Athens (center) image 1101073273701444 ===
+Traceback (most recent call last):
+  File "/home/achatzipapadopoulou/mapillary/10_mun/main.py", line 1152, in main
+    result = analyze_single_image(
+  File "/home/achatzipapadopoulou/mapillary/10_mun/main.py", line 790, in analyze_single_image
+    raise RuntimeError(
+RuntimeError: All image URL candidates failed. thumb_1024_url: RuntimeError("Image download failed from thumb_1024_url: HTTPError('400 Client Error: Bad Request for url: https://scontent-vie1-1.xx.fbcdn.net/m1/v/t6/An-mIJNbVOFYBQ1BXAL3_g1W6EPIG_zMxH4otnc3xI9bFj9l3KjrKVB86Y1pabC5_Ft4utoWTqqRyXzzJXnufglhxG0GF1o3T-1I1vbddXUeNHTD7M8ULj65jvTQ6-CMqo0BMzfxl_Q5bpvyTDdbvg?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=IBXn9Q5xj1TUR6DAJGecSw&_nc_oc=AdqxhXItAq8nmIKFSgZCLfTSwMReUhsTXbpMTP-aCXX_0YQLZ1JFRCxLwNR-eLi7AOA&ccb=10-5&oh=00_Af_b8pA8Ivrg1-9aTiCNg4tDHeAeWFjhJSdI9-C6nrLr9Q&oe=6A63E24A&_nc_sid=201bca')") | thumb_256_url: RuntimeError("Image download failed from thumb_256_url: HTTPError('400 Client Error: Bad Request for url: https://scontent-vie1-1.xx.fbcdn.net/m1/v/t6/An-mIJNbVOFYBQ1BXAL3_g1W6EPIG_zMxH4otnc3xI9bFj9l3KjrKVB86Y1pabC5_Ft4utoWTqqRyXzzJXnufglhxG0GF1o3T-1I1vbddXUeNHTD7M8ULj65jvTQ6-CMqo0BMzfxl_Q5bpvyTDdbvg?stp=s256x192&edm=AOnQwmMEAAAA&_nc_gid=IBXn9Q5xj1TUR6DAJGecSw&_nc_oc=AdqxhXItAq8nmIKFSgZCLfTSwMReUhsTXbpMTP-aCXX_0YQLZ1JFRCxLwNR-eLi7AOA&ccb=10-6&oh=00_Af9vsjYQPWLUAbyy68Fc3gpFVV113-_k7yog4Dp5luKCGA&oe=6A63E24A&_nc_sid=201bca')")
+
+
+=== Failed Athens (center) image 1412273695802462 ===
+Traceback (most recent call last):
+  File "/home/achatzipapadopoulou/mapillary/10_mun/main.py", line 1152, in main
+    result = analyze_single_image(
+  File "/home/achatzipapadopoulou/mapillary/10_mun/main.py", line 790, in analyze_single_image
+    raise RuntimeError(
+RuntimeError: All image URL candidates failed. thumb_1024_url: RuntimeError("Image download failed from thumb_1024_url: HTTPError('400 Client Error: Bad Request for url: https://scontent-vie1-1.xx.fbcdn.net/m1/v/t6/An-BFfuRSlTb7VENYvCv0nMqk66DpU3rCmSAchPP70Fyexmzkb4hpWllHutEi5K1wadylBaQHqMs7U47x20nO42vQ7DAGRLRYHvvD4Entq8NYvsHpDQg00Nv3W2d9VplDKRB2xxsIPQk9qY2CMCt6A?stp=s1024x768&edm=AOnQwmMEAAAA&_nc_gid=IBXn9Q5xj1TUR6DAJGecSw&_nc_oc=Adornjs9Stiao_KhCSZVXSNxbW29XTKfs6Y0BeqKSsN__ps-0sR6IRlG_4d6RzzE_A8&ccb=10-5&oh=00_Af8lCcw7X41goZGPUrY5ki4zufe33odSG9PXtUSf2wpz1Q&oe=6A63FC72&_nc_sid=201bca')") | thumb_256_url: RuntimeError("Image download failed from thumb_256_url: HTTPError('400 Client Error: Bad Request for url: https://scontent-vie1-1.xx.fbcdn.net/m1/v/t6/An-BFfuRSlTb7VENYvCv0nMqk66DpU3rCmSAchPP70Fyexmzkb4hpWllHutEi5K1wadylBaQHqMs7U47x20nO42vQ7DAGRLRYHvvD4Entq8NYvsHpDQg00Nv3W2d9VplDKRB2xxsIPQk9qY2CMCt6A?stp=s256x192&edm=AOnQwmMEAAAA&_nc_gid=IBXn9Q5xj1TUR6DAJGecSw&_nc_oc=Adornjs9Stiao_KhCSZVXSNxbW29XTKfs6Y0BeqKSsN__ps-0sR6IRlG_4d6RzzE_A8&ccb=10-5&oh=00_Af8HlM3Ujb4V-O203rSF3u4JeYJg562qIxFGyRyfZVvtOA&oe=6A63FC72&_nc_sid=201bca')")

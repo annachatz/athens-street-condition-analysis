@@ -1,0 +1,312 @@
+
+======================================================================
+Athens (center)
+======================================================================
+### Urban Street-Condition Characterization for Athens (Center)
+
+#### Overall Characterization:
+The urban street conditions in Athens (center) show moderate levels of visible issues, with a few recurring problems affecting the area's cleanliness and accessibility. The average street condition score indicates a moderate level of concern, with an average severity of 3.0294.
+
+#### Most Common Visible Problems:
+1. **Graffiti on Buildings**: Present in 11 images, indicating significant areas affected by graffiti, particularly on building facades.
+2. **Parked Cars Along Sidewalks**: Observed in 4 images, causing partial obstruction of pedestrian spaces.
+3. **Overgrown Vegetation**: Found in 3 images, impacting the aesthetic appeal and potentially creating safety hazards.
+4. **Scattered Debris**: Visible in 3 images, contributing to a less clean environment.
+5. **Uneven Pavement**: Detected in 3 images, which could pose tripping hazards for pedestrians.
+
+#### Overall Severity:
+The aggregated mean severity of 2.0 across all problem types suggests a moderate level of severity, indicating that while there are visible issues, they do not significantly impede daily activities.
+
+#### Parking and Vehicle Obstruction:
+Parking along sidewalks and streets is a notable issue, with parked cars partially obstructing pedestrian access in several instances. This affects the flow of pedestrian traffic and creates safety concerns.
+
+#### Cleanliness and Maintenance:
+While the area generally appears clean, there are scattered instances of graffiti, overgrown vegetation, and scattered debris. These elements detract from the overall cleanliness and aesthetic quality of the streets.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately impacted by parked vehicles and uneven pavements. While the presence of sidewalks and pedestrian paths is noted, the obstructions caused by parked cars and uneven surfaces can hinder smooth pedestrian movement.
+
+#### Limitations:
+The analysis is based on a limited number of images, which may not fully represent the entire urban landscape. Additionally, the snapshot nature of the images means that the current conditions might differ from those captured during the analysis. Furthermore, the aggregated scores and problem types provide a general overview and should be considered alongside real-time observations for a more comprehensive understanding.
+
+In summary, while the urban center of Athens presents a moderately maintained environment, it faces challenges related to graffiti, vehicle obstruction, and minor cleanliness issues. Addressing these problems would enhance the overall quality of life and accessibility for residents and visitors.
+
+======================================================================
+Piraeus
+======================================================================
+### Urban Street Condition Characterization for Piraeus
+
+#### Overall Characterization:
+The urban street conditions in Piraeus, as observed from the analyzed images, indicate a moderate level of maintenance and cleanliness. While the streets generally appear clean, there are several recurring issues that suggest ongoing challenges in upkeep and organization.
+
+#### Most Common Visible Problems:
+1. **Uneven Pavement**: The most frequent issue noted is uneven pavement, which affects approximately 16% of the analyzed images. This problem is characterized by slight irregularities in the road surface, sidewalks, and pavements.
+2. **Parked Cars**: Approximately 10% of the images show parked cars, either along curbs or partially obstructing the road. This issue is prevalent and contributes to a sense of clutter.
+3. **Graffiti on Walls**: Graffiti is visible on walls in about 8% of the images, indicating a need for regular cleaning and maintenance.
+4. **Double-Parked Cars**: About 8% of the images depict double-parked vehicles, which can lead to traffic congestion and inconvenience for pedestrians and drivers alike.
+5. **Cracked Pavement**: Roughly 6% of the images show signs of wear and tear, including visible cracks in the road surface and pavement near sidewalks.
+
+#### Overall Severity:
+The average street-condition score is 3.0, indicating a moderate level of issues. The mean severity of the problems identified is also 2.0, reflecting that while the problems are present, they do not pose severe hazards or disruptions.
+
+#### Parking and Vehicle Obstruction:
+Parking is a notable concern, with parked cars obstructing the road and sidewalks in various locations. Double-parked vehicles and cars parked along curbs are particularly problematic, affecting visibility and accessibility.
+
+#### Cleanliness and Maintenance:
+While the streets appear relatively clean, there are signs of wear and tear, such as uneven pavements and cracked surfaces. The presence of graffiti and double-parked cars suggests that there might be gaps in regular maintenance and enforcement.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is somewhat compromised by parked cars and trees that partially obscure views. However, the overall layout seems designed to accommodate pedestrian movement, though the presence of parked vehicles can hinder this.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the findings may not reflect the full extent of the street conditions. Additionally, the images are snapshots and may be outdated, as noted in the rules. Further investigation through more comprehensive data collection would provide a more accurate picture of the current state of urban street conditions in Piraeus.
+
+In summary, while Piraeus' streets maintain a generally clean appearance, there are persistent issues related to uneven pavements, parked cars, and graffiti that require attention to improve overall street conditions and pedestrian safety.
+
+======================================================================
+Kallithea
+======================================================================
+### Characterization of Kallithea Street Conditions:
+
+#### Overall Characterization:
+The street conditions in Kallithea appear generally moderate, with a few recurring issues that affect the overall cleanliness and accessibility. The presence of parked vehicles and some minor maintenance concerns contribute to a slightly cluttered appearance.
+
+#### Most Common Visible Problems:
+1. **Parked Vehicles Obstructing Sidewalks**: This is the most frequent issue, with parked cars frequently blocking pedestrian pathways and reducing available space.
+2. **Graffiti on Walls and Containers**: While less common, graffiti is visible on various surfaces, indicating potential neglect or lack of maintenance.
+3. **Uneven Pavement**: Minor unevenness in the road surface is noted in a few images, suggesting possible wear or lack of recent repairs.
+
+#### Overall Severity:
+The average street condition score is 3.0, indicating a moderate level of issues. The severity is generally low to moderate, with most problems being minor and localized.
+
+#### Parking and Vehicle Obstruction:
+Parked vehicles are a significant issue, particularly along the sidewalks and streets. This obstruction limits pedestrian movement and accessibility, especially in areas where the sidewalk is narrow. The presence of cars parked close to the curb or along both sides of the street is common.
+
+#### Cleanliness and Maintenance:
+While the street itself appears relatively clean, there are signs of neglect in terms of maintenance. The presence of graffiti, boarded-up windows, and overgrown vegetation suggests that certain areas might not receive regular upkeep. The occasional cluttered storefront or parked vehicles near entrances also indicates a lack of attention to tidiness.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately affected by the parked vehicles. In many cases, the sidewalks are partially blocked, which can be inconvenient for pedestrians, especially those with mobility challenges. The presence of trees and overhanging branches also occasionally obstructs views and pathways.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the overall picture may not fully represent the entire street network. Additionally, the images are snapshots and may not reflect current conditions due to their age. The aggregated findings provide insights into the most prevalent issues but do not account for seasonal variations or changes in weather conditions.
+
+In summary, while Kallithea's streets are generally clean, they suffer from recurring issues related to parked vehicles and minor maintenance problems. Addressing these issues could significantly improve the overall street conditions and pedestrian experience.
+
+======================================================================
+Nea Smyrni
+======================================================================
+### Characterization of Nea Smyrni Street Conditions:
+
+#### Overall Characterization:
+The street conditions in Nea Smyrni exhibit moderate levels of visible issues, with a few recurring problems affecting the overall cleanliness and functionality of the area. The average street condition score of 3.0 indicates a mix of minor to moderate concerns.
+
+#### Most Common Visible Problems:
+1. **Parked Cars**: The most frequent issue observed is the presence of parked cars, particularly along the sidewalks and streets, which can obstruct pedestrian pathways and limit visibility.
+2. **Uneven Pavement**: There are noticeable areas of uneven pavement, which can pose tripping hazards and affect the overall aesthetic of the street.
+3. **Tree Blockage**: Trees partially obstructing the view of the street are a recurring problem, reducing visibility and potentially causing safety concerns.
+4. **Building Wear**: Some buildings show signs of aging and weathering, contributing to a less maintained appearance.
+
+#### Overall Severity:
+The severity of the issues is generally low to moderate. While there are no major safety hazards reported, the presence of parked cars, uneven pavements, and tree blockages can still impact the quality of life for residents and visitors.
+
+#### Parking and Vehicle Obstruction:
+Parking is a significant concern, with cars frequently parked along the sidewalks and streets, partially obstructing pedestrian pathways and sightlines. This can lead to inconvenience for pedestrians and potentially create safety risks.
+
+#### Cleanliness and Maintenance:
+The street appears relatively clean overall, with minimal litter and debris visible. However, the presence of parked cars and some minor structural issues suggest that regular maintenance might be lacking in certain areas.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately affected by the parked cars and uneven pavements. While the sidewalks are generally clear, the presence of parked vehicles can make it difficult for people to navigate the area comfortably.
+
+#### Limitations:
+The images analyzed are snapshots and may not reflect the current state of the street conditions. Additionally, the aggregated findings are based on the visible evidence captured in the images, which may not account for all potential issues that are not captured in these frames.
+
+In summary, while Nea Smyrni's streets have a generally clean appearance, they suffer from several recurring issues, including parked cars, uneven pavements, and tree blockages. These problems collectively contribute to a moderate level of street condition, which could be improved with better enforcement of parking regulations and regular maintenance efforts.
+
+======================================================================
+Glyfada
+======================================================================
+### Characterization of Glyfada Street Conditions:
+
+#### Overall Characterization:
+Glyfada's streets exhibit a moderate level of maintenance, with some areas showing signs of wear and occasional obstructions. The overall condition is generally clean, though there are recurring issues that need attention.
+
+#### Most Common Visible Problems:
+1. **Parked Cars**: The most frequent issue observed is the presence of parked cars, particularly along the sides of the road and sidewalks, which can obstruct pedestrian pathways and traffic flow.
+2. **Cracked Pavement**: Cracks in the road surface are a notable concern, affecting multiple streets and contributing to the overall wear of the infrastructure.
+3. **Uneven Pavement**: Unevenness in the road surface is another recurring problem, making it challenging for pedestrians and vehicles to navigate smoothly.
+4. **Overgrown Vegetation**: Overgrown vegetation near entrances and sidewalks is a persistent issue, potentially affecting visibility and accessibility.
+
+#### Overall Severity:
+The average street-condition score of 3.0 indicates a moderate level of issues. While the streets are generally clean, the presence of cracks, uneven surfaces, and parked cars creates a sense of wear and tear, suggesting that these conditions could be improved.
+
+#### Parking and Vehicle Obstruction:
+Parked cars are a significant issue, often obstructing sidewalks and partially blocking pedestrian access. This is particularly problematic when cars are parked close to the curb or along both sides of the street. Vehicles also block the road in some instances, leading to potential traffic congestion.
+
+#### Cleanliness and Maintenance:
+Despite the presence of some issues, the streets appear relatively clean overall. However, the recurring problems with cracked pavement, uneven surfaces, and overgrown vegetation suggest that regular maintenance is necessary to keep the streets in good condition.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately affected by the parked cars and uneven surfaces. While the sidewalks are generally clear, the presence of parked cars and cracks can make walking uncomfortable and potentially hazardous.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the findings may not fully represent the entire municipality. Additionally, the images are snapshots and may be outdated, meaning the current conditions might differ from those captured in the analysis.
+
+In summary, Glyfada's streets are moderately maintained but suffer from recurring issues such as parked cars, cracked pavement, and uneven surfaces. Regular upkeep is essential to improve the overall condition and ensure safe and accessible streets for residents and visitors.
+
+======================================================================
+Marousi
+======================================================================
+### Urban Street-Condition Characterization for Marousi
+
+#### Overall Characterization:
+The street conditions in Marousi show a moderate level of maintenance and cleanliness, with some recurring issues affecting the overall appearance and functionality of the area. The streets are generally clean, but there are noticeable problems that could impact pedestrian and vehicular movement.
+
+#### Most Common Visible Problems:
+1. **Uneven Pavement**: Minor unevenness in the road surface is frequently observed, affecting the smoothness of the drive.
+2. **Overgrown Vegetation**: Overgrown bushes and trees along sidewalks and fences are a common sight, detracting from the aesthetic appeal.
+3. **Traffic Congestion**: Multiple vehicles waiting at roundabouts and along roads indicate potential traffic flow issues.
+4. **Parked Cars**: A significant number of parked cars are seen along the sides of the road, sometimes obstructing the sidewalk and reducing pedestrian space.
+
+#### Overall Severity:
+The average street-condition score is 3.0 out of 5, indicating a moderate level of issues. The problems are generally of low to moderate severity, with some instances of higher severity noted, particularly concerning uneven pavement and traffic congestion.
+
+#### Parking and Vehicle Obstruction:
+Parking is a notable issue, with cars frequently parked along the sides of the road, partially obstructing the sidewalk and potentially causing congestion. This affects pedestrian movement and accessibility.
+
+#### Cleanliness and Maintenance:
+While the streets are generally clean, the presence of overgrown vegetation and occasional litter suggests that regular maintenance efforts might be lacking. The uneven pavement and cracked surfaces also indicate a need for better upkeep.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is compromised by the presence of parked cars along the sidewalks, which can make it difficult for people to walk comfortably. The uneven pavement and potential litter further reduce the quality of the pedestrian experience.
+
+#### Limitations:
+The analysis is based on a limited set of images, which may not capture all aspects of the street conditions. Additionally, the images are snapshots and may be outdated, so the current state of the streets could differ. The aggregated findings provide a snapshot of the most common issues but do not account for seasonal variations or changes in weather conditions.
+
+In summary, while Marousi's streets are generally clean, they suffer from several recurring issues that affect their usability and aesthetics. Regular maintenance and improved parking regulations would help address these concerns and enhance the overall quality of life for residents and visitors.
+
+======================================================================
+Peristeri
+======================================================================
+### Urban Street-Condition Characterization for Peristeri
+
+#### Overall Characterization:
+The street conditions in Peristeri show moderate levels of deterioration and minor to moderate obstructions. The overall cleanliness and maintenance are satisfactory, though there are areas where improvement can be made.
+
+#### Most Common Visible Problems:
+1. **Uneven Pavement**: Slight unevenness in various surfaces such as pavements, roads, and sidewalks is frequently observed.
+2. **Cracked Pavement**: Visible cracks in the pavement surface are a recurring issue.
+3. **Parked Cars**: Vehicles are parked along both sides of the street, sometimes obstructing sidewalks and views.
+4. **Overgrown Plants**: Overgrown vegetation is seen growing through the pavement and around buildings.
+
+#### Overall Severity:
+The average street-condition score is 3.0 out of 5, indicating a moderate level of issues. The mean severity of the problems is generally low to moderate, with some issues being more severe than others.
+
+#### Parking and Vehicle Obstruction:
+Parking is a significant issue, with vehicles often parked along both sides of the street, sometimes blocking sidewalks and obstructing views. Double-parking and parked cars near buildings are also noted.
+
+#### Cleanliness and Maintenance:
+While the streets appear relatively clean, there are signs of wear and tear, particularly in the form of uneven pavements and cracked surfaces. Some areas show signs of neglect, such as overgrown plants and graffiti on walls.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately affected by parked vehicles and overgrown vegetation. Sidewalks are occasionally blocked by parked cars, which can hinder pedestrian movement.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the snapshot may not fully represent the current state of the entire area. Additionally, the images may be outdated, as they are from Mapillary, which captures street conditions at different times.
+
+In summary, while Peristeri's streets are generally clean and well-maintained, there are ongoing issues with uneven pavements, cracked surfaces, and vehicle obstruction that need attention. Improvements in these areas could enhance the overall quality of life for residents and visitors.
+
+======================================================================
+Chalandri
+======================================================================
+### Characterization of Chalandri Street Conditions:
+
+#### Overall Characterization:
+Chalandri shows moderate street conditions with a mix of visible issues and generally clean streets. The municipality faces challenges primarily related to vehicle and pedestrian accessibility, as well as some maintenance concerns.
+
+#### Most Common Visible Problems:
+1. **Parked Vehicles Blocking Sidewalks**: This is the most frequent issue, affecting nearly 20% of the analyzed images. Cars are often parked close to the sidewalk, partially obstructing pedestrian access.
+2. **Overgrown Vegetation**: Overgrown plants and weeds are observed in about 10% of the images, indicating a lack of regular maintenance.
+3. **Parked Cars**: While not as prevalent as parked cars on sidewalks, cars are frequently parked along the street, affecting visibility and maneuverability.
+4. **Trees Blocking Sidewalks**: Trees overhanging the sidewalk are noted in several images, which can pose a safety hazard for pedestrians.
+
+#### Overall Severity:
+The average street condition score is 3.0, indicating a moderate level of issues. The mean severity of the problems found is also 2.0, suggesting that while the problems are noticeable, they do not significantly impede daily activities.
+
+#### Parking and Vehicle Obstruction:
+Parking is a significant concern, with vehicles frequently obstructing both sidewalks and the road. This affects pedestrian movement and visibility, particularly at intersections and narrow streets.
+
+#### Cleanliness and Maintenance:
+While the streets appear relatively clean, there are signs of neglect, including overgrown vegetation, graffiti, and minor debris. Regular maintenance is needed to keep the area tidy and safe.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is moderately affected by parked cars and overhanging trees. While the sidewalks are not entirely blocked, the presence of parked vehicles and vegetation can make it difficult for pedestrians to navigate safely.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the overall picture might not fully represent the entire area. Additionally, the images may be outdated, as they are snapshots from a specific time period. Further investigation would be necessary to get a more comprehensive understanding of the current street conditions.
+
+In summary, Chalandri faces moderate street conditions with notable issues in vehicle and pedestrian accessibility, vegetation management, and general maintenance. Addressing these areas could improve the quality of life for residents and visitors.
+
+======================================================================
+Zografou
+======================================================================
+### Urban Street-Condition Characterization for Zografou
+
+#### Overall Characterization:
+The street conditions in Zografou show moderate levels of maintenance and cleanliness, with some recurring issues affecting the overall appearance and functionality of the area. The presence of overgrown vegetation, uneven pavements, and parked vehicles are notable concerns.
+
+#### Most Common Visible Problems:
+1. **Uneven Pavement**: Slight unevenness in the pavement is frequently observed, impacting the smoothness of the road.
+2. **Overgrown Vegetation**: Trees and bushes along the sides of the road and near sidewalks are often overgrown, creating an unsightly and potentially hazardous environment.
+3. **Poor Road Markings**: Some road markings are faded or unclear, which could lead to confusion for drivers and pedestrians.
+4. **Parked Cars**: Vehicles are parked along both sides of the street, sometimes partially obstructing the sidewalk and the road itself.
+
+#### Overall Severity:
+The average street-condition score of 3.01 indicates a moderate level of concern. While the streets do not appear to be in dire condition, there are several areas that require attention to improve their overall state.
+
+#### Parking and Vehicle Obstruction:
+Parked cars are a significant issue, with vehicles often obstructing the sidewalk and the road. This can hinder pedestrian movement and create safety hazards. The presence of double-parked cars and cars parked close to the curb further exacerbates these problems.
+
+#### Cleanliness and Maintenance:
+Despite some visible litter and overgrown vegetation, the streets generally appear clean. However, the presence of overgrown plants and potential litter suggests that regular maintenance and cleaning efforts are needed to keep the area tidy.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is somewhat compromised due to the parked cars and overgrown vegetation. Overgrown bushes and trees partially obscure sidewalks, making it difficult for pedestrians to navigate safely. The uneven pavement also poses a risk to those walking.
+
+#### Limitations:
+The analysis is based on a limited number of images, so the snapshot provided may not fully represent the current state of the entire area. Additionally, the images may be outdated, as they are from Mapillary, which captures street conditions at specific points in time.
+
+### Summary:
+Zografou's streets exhibit moderate levels of maintenance and cleanliness, with recurring issues such as uneven pavements, overgrown vegetation, and parked cars. These problems collectively impact the overall condition and functionality of the area. Regular maintenance and improved parking regulations would help address these issues and enhance the quality of life for residents and visitors.
+
+======================================================================
+Ilioupoli
+======================================================================
+### Characterization of Urban Street Conditions in Ilioupoli
+
+#### Overall Characterization:
+The urban street conditions in Ilioupoli show moderate levels of maintenance and cleanliness, with some recurring issues affecting pedestrian accessibility and visual clarity. The streets appear generally clean but exhibit various problems that detract from their overall quality.
+
+#### Most Common Visible Problems:
+1. **Parked Cars**: The most frequent issue observed is the presence of parked cars, particularly those obstructing sidewalks and views. This problem is widespread across multiple images, indicating a need for better enforcement of parking regulations.
+2. **Overgrown Vegetation**: Overgrown vegetation, including grass, bushes, and trees, is another common issue, especially near sidewalks and roadsides. This can lead to reduced visibility and potential safety hazards.
+3. **Uneven Pavement**: There are noticeable patches of uneven pavement, which might cause discomfort for pedestrians and cyclists, and could be a tripping hazard.
+
+#### Overall Severity:
+The average street-condition score is 3.0 out of 5, suggesting a moderate level of issues. The mean severity of the problems is also 2.0, indicating that while the problems are present, they are not severe enough to cause significant disruptions.
+
+#### Parking and Vehicle Obstruction:
+Parking is a major concern, with vehicles frequently obstructing sidewalks, views, and pedestrian pathways. This not only hinders accessibility but also creates safety risks. The presence of double-parked cars and vehicles too close to curbs further exacerbates these issues.
+
+#### Cleanliness and Maintenance:
+While the streets appear relatively clean, there are signs of wear and tear, such as peeling paint on buildings and slight overgrowth of vegetation. The presence of trash bins and graffiti indicates that while efforts are made to maintain cleanliness, there are still areas where littering occurs.
+
+#### Pedestrian Accessibility:
+Pedestrian accessibility is compromised by the presence of parked cars along sidewalks and the occasional obstruction of views by trees. This can make it difficult for pedestrians to navigate safely, especially in areas with narrow sidewalks.
+
+#### Limitations:
+The analysis is based on a limited number of images, which may not fully represent the entire extent of the issues. Additionally, the images are snapshots and may be outdated, so the current state of the streets could differ. Furthermore, the aggregated findings do not provide detailed information about specific locations within Ilioupoli, which could vary significantly.
+
+### Conclusion:
+The urban street conditions in Ilioupoli are generally maintained at a moderate level, but several recurring issues, primarily related to parked cars and overgrown vegetation, negatively impact pedestrian accessibility and visual clarity. Addressing these issues would likely improve the overall quality of life for residents and visitors.

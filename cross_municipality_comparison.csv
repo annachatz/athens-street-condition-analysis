@@ -1,0 +1,11 @@
+﻿municipality,n_images_analyzed,avg_condition_score,share_images_with_any_problem,n_distinct_problem_types,top_problem_type,top_problem_share
+Piraeus,50,3.0,0.94,55,uneven_pavement,0.16
+Kallithea,50,3.0,0.92,54,parked_cars,0.12
+Nea Smyrni,50,3.0,0.96,50,parked_cars,0.16
+Glyfada,50,3.0,0.92,46,parked_cars,0.18
+Peristeri,50,3.0,0.98,53,uneven_pavement,0.18
+Marousi,50,3.0,0.94,47,uneven_pavement,0.18
+Chalandri,50,3.0,0.98,47,parked_cars_on_sidewalk,0.18
+Ilioupoli,50,3.0,1.0,49,parked_cars,0.22
+Zografou,50,3.012,0.88,48,uneven_pavement,0.18
+Athens (center),48,3.029,0.771,31,graffiti_on_buildings,0.229

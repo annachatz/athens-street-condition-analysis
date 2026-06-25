@@ -1,0 +1,481 @@
+﻿municipality,canonical_problem_type,n_images_with_problem,share_of_images,mean_severity,mean_confidence,example_evidence
+Athens (center),graffiti_on_buildings,11,0.22916666666666666,2.0,0.8,graffiti visible on the walls of buildings | visible graffiti on multiple buildings | large red graffiti on building facade | Graffiti is visible on the walls of the buildings.
+Athens (center),parked_cars_along_sidewalk,4,0.08333333333333333,2.0,0.8,"cars parked along the sidewalk, partially obstructing pedestrian access. | cars parked close to the sidewalk | cars parked along the sidewalk, partially obstructing pedestrian space | Cars parked along the sidewalk, partially obstructing pedestrian access."
+Athens (center),graffiti_on_walls,3,0.0625,2.0,0.8000000000000002,graffiti visible on the wall of the building on the right. | graffiti visible on walls of buildings | graffiti is visible on the wall behind the cars
+Athens (center),overgrown_vegetation,3,0.0625,2.0,0.8000000000000002,Vegetation is growing beyond the boundaries of the sidewalk. | Vegetation along the path is overgrown. | Bushes and trees appear to be overgrown.
+Athens (center),parked_cars_blocking_sidewalk,3,0.0625,2.0,0.8000000000000002,"cars parked close to the sidewalk, partially obstructing pedestrian access | cars parked close to the sidewalk | Cars are parked close to the sidewalk, partially obstructing pedestrian access."
+Athens (center),scattered_debris,3,0.0625,2.0,0.7333333333333334,small pieces of litter on the ground | leaves and small debris scattered on the ground | small pieces of litter on the ground
+Athens (center),uneven_pavement,3,0.0625,2.0,0.7333333333333334,slight unevenness in the paving stones | slight unevenness in the pavement surface | slight unevenness in the pavement surface
+Athens (center),overgrown_bushes,2,0.041666666666666664,2.0,0.8,bushes on both sides of the path appear to be overgrown | bushes on both sides of the path appear to be overgrown
+Athens (center),parked_cars_along_sidewalks,2,0.041666666666666664,2.0,0.8,"cars parked along both sidewalks. | cars parked along sidewalks, partially obstructing pedestrian space"
+Athens (center),parked_car,2,0.041666666666666664,1.5,0.8,a parked car is visible near the curb. | yellow car parked on the right side of the street
+Athens (center),blurred_image,1,0.020833333333333332,2.0,0.8,"image appears out of focus, details are not clear"
+Athens (center),cluttered_areas,1,0.020833333333333332,2.0,0.8,red ladder and various items near the sidewalk suggest clutter.
+Athens (center),cracked_pavement,1,0.020833333333333332,2.0,0.8,visible cracks in the pavement tiles
+Athens (center),graffiti_on_building,1,0.020833333333333332,2.0,0.8,Graffiti is visible on the building's exterior.
+Athens (center),graffiti_on_wall,1,0.020833333333333332,2.0,0.8,graffiti covering part of the wall
+Athens (center),litter_bin_missing_cover,1,0.020833333333333332,2.0,0.7,trash can without a cover near the pole
+Athens (center),obstructed_path_by_scooters,1,0.020833333333333332,2.0,0.8,scooters parked on the sidewalk partially blocking pedestrian access.
+Athens (center),overgrown_plants,1,0.020833333333333332,2.0,0.8,plants growing over the edge of the sidewalk
+Athens (center),parked_car_blockage,1,0.020833333333333332,2.0,0.8,A parked car partially blocks the sidewalk.
+Athens (center),parked_cars,1,0.020833333333333332,2.0,0.8,cars parked along both sides of the street.
+Athens (center),parked_cars_blocking_sidewalks,1,0.020833333333333332,2.0,0.8,cars parked close to the sidewalk.
+Athens (center),parked_vehicle_obstructing_view,1,0.020833333333333332,2.0,0.8,A vehicle is partially obstructing the view of the street.
+Athens (center),parked_vehicle_obstruction,1,0.020833333333333332,2.0,0.8,a scooter parked on the sidewalk
+Athens (center),pedestrian_crosswalks,1,0.020833333333333332,2.0,0.8,pedestrian crosswalks are present but not heavily used.
+Athens (center),poor_sidewalk_maintenance,1,0.020833333333333332,2.0,0.8,sidewalk appears uneven and may have tripping hazards.
+Athens (center),traffic_congestion,1,0.020833333333333332,2.0,0.8,cars are stopped at a traffic light
+Athens (center),traffic_light_issues,1,0.020833333333333332,2.0,0.7,traffic lights are visible but their state is unclear due to angle
+Athens (center),traffic_light_red_signal,1,0.020833333333333332,2.0,0.8,red traffic light is visible indicating a stop.
+Athens (center),uneven_crosswalks,1,0.020833333333333332,2.0,0.7,crosswalk lines appear faded and uneven
+Athens (center),uneven_seating_arrangement,1,0.020833333333333332,2.0,0.8,tables and chairs are unevenly spaced along the sidewalk.
+Athens (center),bare_trees,1,0.020833333333333332,1.0,0.7,"trees without leaves, suggesting winter or early spring"
+Chalandri,parked_cars_on_sidewalk,9,0.18,2.0,0.8,"cars parked along the sidewalk near the curb. | cars parked along the sidewalk, partially obstructing pedestrian access | cars parked on the sidewalk | cars parked along the sidewalk, partially obstructing pedestrian access"
+Chalandri,parked_cars,7,0.14,2.0,0.8,cars parked along both sides of the street. | cars parked along the street | cars parked on both sides of the street. | cars parked along both sides of the street.
+Chalandri,overgrown_vegetation,5,0.1,2.0,0.8,Weeds and plants growing through the fence and around the base of the building. | vegetation along the sidewalk appears overgrown. | Vegetation growing over the fence and wall. | trees and bushes appear to be overgrown near the entrance.
+Chalandri,parked_cars_blocking_sidewalk,5,0.1,2.0,0.8,"cars parked close to the edge of the sidewalk. | cars parked close to the sidewalk, partially obstructing pedestrian access. | cars parked close to the edge of the sidewalk. | cars parked close to the sidewalk."
+Chalandri,parked_cars_along_sidewalk,3,0.06,2.0,0.8000000000000002,cars parked along the sidewalk | cars parked close to the sidewalk | cars parked along the sidewalk
+Chalandri,parked_vehicle_on_sidewalk,3,0.06,2.0,0.8000000000000002,motorcycles and cars parked along the sidewalk. | a white van is parked partially on the sidewalk. | a white van is parked partially on the sidewalk.
+Chalandri,tree_shadows_on_pavement,3,0.06,2.0,0.8000000000000002,trees casting shadows on the pavement | trees casting shadows on the pavement | trees casting shadows on the pavement
+Chalandri,cracked_pavement,2,0.04,2.0,0.75,visible cracks in the pavement | visible cracks in the sidewalk pavement
+Chalandri,graffiti_on_wall,2,0.04,2.0,0.8,graffiti on the wall to the left side of the street. | multiple layers of graffiti covering the wall
+Chalandri,overgrown_trees,2,0.04,2.0,0.8,trees appear to be overgrown and need trimming. | trees near buildings appear overgrown.
+Chalandri,overhead_wires,2,0.04,2.0,0.8,multiple overhead wires crossing the street. | multiple overhead wires crossing the street.
+Chalandri,traffic_congestion,2,0.04,2.0,0.8,multiple vehicles waiting at a traffic light. | vehicles are stopped at a traffic light.
+Chalandri,trees_blocking_sidewalk,2,0.04,2.0,0.8,"trees partially obstructing the sidewalk. | trees overhanging the sidewalk, potentially causing obstruction."
+Chalandri,uneven_pavement,2,0.04,2.0,0.8,slight unevenness in the pavement near the curb. | small uneven patches visible on the road surface.
+Chalandri,abandoned_debris,1,0.02,2.0,0.8,There is debris and trash scattered near the entrance.
+Chalandri,broken_fencing,1,0.02,2.0,0.8,The fence is bent and appears to be damaged.
+Chalandri,broken_window,1,0.02,2.0,0.8,a broken window on the building facade
+Chalandri,building_condition,1,0.02,2.0,0.7,buildings show signs of wear and tear.
+Chalandri,cluttered_storefront,1,0.02,2.0,0.8,items stacked inside storefront
+Chalandri,graffiti_on_window,1,0.02,2.0,0.8,red graffiti on window
+Chalandri,missing_curb,1,0.02,2.0,0.8,"some areas lack proper curbs, especially near the sidewalk."
+Chalandri,narrow_road,1,0.02,2.0,0.7,limited space between buildings and parked cars
+Chalandri,narrow_streets,1,0.02,2.0,0.8,limited space between buildings and parked cars
+Chalandri,obstructed_view,1,0.02,2.0,0.8,cars parked on both sides partially block the road view
+Chalandri,overgrown_grass,1,0.02,2.0,0.8,grass near the sidewalk appears overgrown.
+Chalandri,overgrown_hedges,1,0.02,2.0,0.8,hedges overgrowing the wall
+Chalandri,overgrown_plants,1,0.02,2.0,0.8,green plants growing over the wall
+Chalandri,overhanging_railing,1,0.02,2.0,0.8,an overhanging railing on the building's balcony
+Chalandri,overhanging_tree_branches,1,0.02,2.0,0.8,tree branches overhang into the road.
+Chalandri,overhanging_wires,1,0.02,2.0,0.8,wires appear to be hanging low near the poles.
+Chalandri,parked_car,1,0.02,2.0,0.8,A blue car parked near the gate.
+Chalandri,parked_car_block_view,1,0.02,2.0,0.8,a parked car partially obscures the view of the street.
+Chalandri,parked_cars_block_view,1,0.02,2.0,0.8,cars parked on both sides partially obstructing the view.
+Chalandri,parked_cars_blocking_sidewalks,1,0.02,2.0,0.8,"cars parked close to the sidewalk, partially obstructing pedestrian access."
+Chalandri,parked_vehicle_obstruction,1,0.02,2.0,0.8,a parked vehicle partially obstructs the view of the sidewalk.
+Chalandri,poor_awning_condition,1,0.02,2.0,0.8,awning on the right side appears worn out
+Chalandri,poor_pavement_condition,1,0.02,2.0,0.7,some areas of the pavement look worn out.
+Chalandri,poor_signage,1,0.02,2.0,0.7,partially obscured or damaged traffic sign.
+Chalandri,potential_safety_concern,1,0.02,2.0,0.7,cones placed at the entrance suggest a possible hazard or construction area.
+Chalandri,reflective_surface_issues,1,0.02,2.0,0.7,distorted view due to reflective surface
+Chalandri,traffic_light,1,0.02,2.0,0.8,traffic lights present at the intersection.
+Chalandri,tree_overhanging,1,0.02,2.0,0.8,trees overhanging the road slightly.
+Chalandri,trees_blocking_sidewalks,1,0.02,2.0,0.8,trees overhanging the sidewalks.
+Chalandri,trees_blocking_view,1,0.02,2.0,0.8,trees partially obstructing the view of the street
+Chalandri,unlevel_pavement,1,0.02,2.0,0.8,slight unevenness in the pavement near the wall
+Chalandri,overexposed_image,1,0.02,1.0,0.8,"the image is overexposed, making details hard to discern."
+Chalandri,pedestrian_activity,1,0.02,1.0,0.7,a few pedestrians walking on the sidewalk.
+Glyfada,parked_cars,9,0.18,1.8888888888888888,0.8,two cars parked on the street | cars parked along both sides of the street | cars parked along the side of the road | cars parked along the curb.
+Glyfada,cracked_pavement,6,0.12,2.0,0.8000000000000002,small cracks visible on the road surface. | visible cracks in the road surface | small cracks visible on the road surface. | visible cracks along the road surface.
+Glyfada,uneven_pavement,6,0.12,2.0,0.75,slight unevenness in the pavement near the curb. | slight unevenness in the road surface near the curb. | slight unevenness in the road surface | slight discoloration and unevenness on the road surface
+Glyfada,parked_cars_on_sidewalk,5,0.1,2.0,0.8,"cars parked partially on the sidewalk. | cars parked on the sidewalk | cars parked partially on the sidewalk. | cars parked along the sidewalk, partially obstructing pedestrian access."
+Glyfada,parked_cars_along_sidewalk,4,0.08,2.0,0.8,cars parked close to the sidewalk | cars parked along the sidewalk on both sides. | cars parked along both sides of the street near the sidewalk | cars parked along both sides of the street close to the sidewalk.
+Glyfada,overgrown_vegetation,3,0.06,2.0,0.8000000000000002,Vegetation is growing close to the entrance gate. | vegetation extends into the sidewalk area | large bush near sidewalk
+Glyfada,uneven_curb,3,0.06,2.0,0.8000000000000002,slight unevenness at the curb edge. | slight unevenness at the curb edge. | slight unevenness at the curb edge
+Glyfada,double_parked_car,2,0.04,2.0,0.8,a car is parked across two lanes. | a car is parked partially across two lanes.
+Glyfada,missing_curb,2,0.04,2.0,0.8,part of the curb is missing on the left side | part of the sidewalk is missing or uneven
+Glyfada,parked_cars_blocking_road,2,0.04,2.0,0.8,cars parked on both sides of the road partially obstructing lanes | cars are parked close to the edge of the road.
+Glyfada,trees_blocking_view,2,0.04,2.0,0.8,trees partially obscuring the view of the street | trees partially obscure the view of the street.
+Glyfada,utility_poles,2,0.04,2.0,0.8,utility poles with wires crossing the street | utility poles are present and slightly obstructing the view
+Glyfada,broken_pavement,1,0.02,2.0,0.8,broken tiles on the sidewalk near the tree
+Glyfada,broken_sidewalk_section,1,0.02,2.0,0.8,a large section of the sidewalk is missing or broken.
+Glyfada,construction_scaffolding,1,0.02,2.0,0.8,building under construction with scaffolding and green netting
+Glyfada,curb_too_close_to_cars,1,0.02,2.0,0.8,some cars are parked very close to the curb.
+Glyfada,debris_on_road,1,0.02,2.0,0.8,small pieces of debris scattered on the road surface.
+Glyfada,dumpster_on_sidewalk,1,0.02,2.0,0.8,a large dumpster partially obstructing the sidewalk.
+Glyfada,missing_curb_stones,1,0.02,2.0,0.8,some sections of the curb stones appear missing or broken.
+Glyfada,open_gate,1,0.02,2.0,0.8,a partially open gate allows access to the property.
+Glyfada,over_parking,1,0.02,2.0,0.8,"cars parked close to the curb, partially blocking the sidewalk"
+Glyfada,overhanging_object,1,0.02,2.0,0.7,"a large object is hanging over the road, possibly a tarp or banner."
+Glyfada,parked_car_on_sidewalk,1,0.02,2.0,0.8,"a red car is parked on the sidewalk, partially blocking pedestrian access."
+Glyfada,parked_cars_block_view,1,0.02,2.0,0.8,cars parked along both sides of the street partially obstructing the view.
+Glyfada,parked_cars_obstructing_traffic,1,0.02,2.0,0.8,cars parked along both sides of the road.
+Glyfada,parked_cars_too_close_to_road,1,0.02,2.0,0.8,cars parked very close to the edge of the road.
+Glyfada,parked_vehicle_blockage,1,0.02,2.0,0.8,cars parked close to the curb partially obstructing the view.
+Glyfada,parked_vehicle_obstruction,1,0.02,2.0,0.8,"cars parked close to the curb, partially obstructing the sidewalk"
+Glyfada,parked_vehicle_on_sidewalk,1,0.02,2.0,0.8,cars parked along the curb near the edge of the sidewalk.
+Glyfada,parking_density_high,1,0.02,2.0,0.8,cars are parked along both sides of the street.
+Glyfada,potential_debris,1,0.02,2.0,0.7,blue container on the left side of the road suggests possible litter or waste.
+Glyfada,shade_issues,1,0.02,2.0,0.8,trees casting shadows on the road.
+Glyfada,shadow_casting_trees,1,0.02,2.0,0.8,trees casting shadows on the road
+Glyfada,sunlight_blockage,1,0.02,2.0,0.8,trees partially blocking the sun.
+Glyfada,traffic_congestion,1,0.02,2.0,0.8,"multiple vehicles parked and some moving traffic, indicating congestion."
+Glyfada,trash_bins_missing_labels,1,0.02,2.0,0.7,trash bins lack visible labels indicating their purpose.
+Glyfada,tree_overhanging,1,0.02,2.0,0.8,"trees overhang the road slightly, potentially causing issues during heavy rain."
+Glyfada,trees_block_view,1,0.02,2.0,0.8,trees on either side of the street partially obscure the view.
+Glyfada,trees_blocking_sidewalks,1,0.02,2.0,0.8,"trees growing close to the sidewalk, potentially obstructing pedestrian movement."
+Glyfada,trees_casting_shadows,1,0.02,2.0,0.8,trees casting shadows on the road
+Glyfada,unpainted_tree_trunks,1,0.02,2.0,0.8,"tree trunks appear white-painted, which may be faded."
+Glyfada,unsecured_garage_doors,1,0.02,2.0,0.8,garage doors appear to be unsecured
+Glyfada,utility_poles_close_to_road,1,0.02,2.0,0.8,utility poles are positioned very close to the road.
+Glyfada,utility_poles_on_sidewalk,1,0.02,2.0,0.8,utility poles placed on the sidewalk
+Glyfada,vegetation_overgrowth,1,0.02,2.0,0.8,some bushes appear to be overgrown near the sidewalk.
+Glyfada,trees_along_sidewalk,1,0.02,1.0,0.8,trees planted along the sidewalk.
+Ilioupoli,parked_cars,11,0.22,2.0,0.8,cars parked along the sides of the road. | a white car is parked on the right side of the road. | cars parked along the side of the road. | cars parked along the side of the road.
+Ilioupoli,overgrown_vegetation,6,0.12,2.0,0.8000000000000002,grass and plants growing unchecked along the roadside | trees and bushes appear to be overgrown near the road. | vegetation growing near the sidewalk and building walls. | trees and bushes appear to be overgrown along the sidewalk.
+Ilioupoli,parked_cars_along_sidewalk,5,0.1,2.0,0.8,cars parked along the sidewalk | cars parked along the sidewalk near the buildings. | cars parked along both sides of the street near the sidewalk. | cars parked along the sidewalk near the grassy area.
+Ilioupoli,parked_cars_on_sidewalk,5,0.1,2.0,0.8,"cars parked along the sidewalk. | cars parked along the sidewalk, partially obstructing pedestrian access. | cars parked on the sidewalk near the curb. | cars parked along the sidewalk, partially obstructing pedestrian access."
+Ilioupoli,uneven_pavement,4,0.08,2.0,0.75,slight unevenness in the road surface near the curb | slight unevenness in the road surface | small patches of grass growing through cracks in pavement | slight unevenness in the pavement near the curb.
+Ilioupoli,cracked_pavement,3,0.06,2.0,0.8000000000000002,slight cracks visible in the sidewalk | small cracks visible on the road surface. | visible cracks in the pavement
+Ilioupoli,blurred_image,2,0.04,2.0,0.75,"image is blurry, making details hard to discern. | image is blurry, making details hard to discern."
+Ilioupoli,cluttered_sidewalks,2,0.04,2.0,0.75,some items appear to be placed on the sidewalks. | some areas of the sidewalk appear to have items placed on them.
+Ilioupoli,parked_cars_blocking_sidewalk,2,0.04,2.0,0.8,"cars are parked close to the edge of the sidewalk. | two cars are parked close to the curb, partially obstructing pedestrian access."
+Ilioupoli,parked_cars_blocking_view,2,0.04,2.0,0.8,"cars are parked close to the edge of the road, partially obscuring the view. | cars are parked close to the edge of the road, partially obscuring the view"
+Ilioupoli,parked_cars_obstructing_sidewalk,2,0.04,2.0,0.8,"cars parked close to the sidewalk, partially blocking pedestrian access | Two cars are parked close to the sidewalk, partially blocking pedestrian access."
+Ilioupoli,poor_road_surface,2,0.04,2.0,0.7,slight unevenness in the road surface near the curb | some patches of worn-out asphalt on the road surface.
+Ilioupoli,trash_bins,2,0.04,2.0,0.8,trash bins placed on the sidewalk. | blue and green trash bins on the left side of the street.
+Ilioupoli,tree_shadows_on_pavement,2,0.04,2.0,0.8,trees casting shadows on the road surface. | trees casting shadows on the pavement.
+Ilioupoli,trees_blocking_sidewalks,2,0.04,2.0,0.8,"trees partially obstructing the sidewalks. | trees overhanging the sidewalks, potentially causing pedestrians to step into the road."
+Ilioupoli,trees_blocking_view,2,0.04,2.0,0.8,trees partially obscuring the view of the road | trees partially obstructing the view of the street.
+Ilioupoli,broken_window,1,0.02,2.0,0.7,a broken window pane on the upper floor
+Ilioupoli,building_balconies,1,0.02,2.0,0.8,buildings have balconies with railings.
+Ilioupoli,cluttered_balconies,1,0.02,2.0,0.8,some balconies appear cluttered with items.
+Ilioupoli,double_parked_car,1,0.02,2.0,0.8,a red car is parked partially on the sidewalk
+Ilioupoli,garage_cover_missing,1,0.02,2.0,0.8,partially open garage door exposing concrete structure
+Ilioupoli,graffiti_on_bins,1,0.02,2.0,0.8,green bin with black graffiti near the curb.
+Ilioupoli,graffiti_on_wall,1,0.02,2.0,0.8,graffiti visible on the wall near the trees.
+Ilioupoli,littered_area,1,0.02,2.0,0.8,trash bin with graffiti and items scattered around
+Ilioupoli,obstructed_view_by_trees,1,0.02,2.0,0.8,trees partially obscure the view of the building behind
+Ilioupoli,overgrown_bushes,1,0.02,2.0,0.8,some bushes appear overgrown near the sidewalk.
+Ilioupoli,overgrown_trees,1,0.02,2.0,0.8,trees overhanging onto the sidewalk
+Ilioupoli,overgrown_vegetation_right_side,1,0.02,2.0,0.8,trees and bushes appear to be overgrown on the right side of the street
+Ilioupoli,parked_car,1,0.02,2.0,0.8,a white car is parked on the side of the road.
+Ilioupoli,parked_car_obstructing_pavement,1,0.02,2.0,0.8,silver car partially obstructing the sidewalk.
+Ilioupoli,parked_car_obstructing_view,1,0.02,2.0,0.8,a parked car partially obstructs the view of the street.
+Ilioupoli,parked_cars_block_view,1,0.02,2.0,0.8,cars parked close to the curb partially block the view of the street
+Ilioupoli,parked_cars_blocking_sidewalks,1,0.02,2.0,0.8,cars parked close to the sidewalk.
+Ilioupoli,parked_cars_too_close_to_curbs,1,0.02,2.0,0.8,some parked cars are very close to the curbs.
+Ilioupoli,parked_vehicle_obstruction,1,0.02,2.0,0.8,cars parked along the curb.
+Ilioupoli,parked_vehicles,1,0.02,2.0,0.8,cars parked along both sides of the street.
+Ilioupoli,peeling_paint,1,0.02,2.0,0.8,visible peeling paint on the building's exterior wall
+Ilioupoli,poor_visibility,1,0.02,2.0,0.8,visibility is reduced due to blurriness.
+Ilioupoli,potential_electrical_hazard,1,0.02,2.0,0.7,"power lines are close to the trees, which could pose a hazard if branches fall."
+Ilioupoli,slight_overgrowth,1,0.02,2.0,0.8,some greenery is growing near the sidewalk.
+Ilioupoli,stop_sign_obscured_by_trees,1,0.02,2.0,0.8,red stop sign partially hidden behind trees on the right side of the street.
+Ilioupoli,trash_bin_on_curb,1,0.02,2.0,0.8,green trash bin placed on the sidewalk near the curb.
+Ilioupoli,trash_bins_on_sidewalk,1,0.02,2.0,0.8,blue trash bins placed on the sidewalk near the road.
+Ilioupoli,trash_bins_out_of_place,1,0.02,2.0,0.8,blue and green trash bins placed on the street near the sidewalk
+Ilioupoli,tree_blockage,1,0.02,2.0,0.8,trees on the right side partially obscure the view of the street.
+Ilioupoli,tree_branches_overhanging,1,0.02,2.0,0.8,tree branches are hanging over the road
+Ilioupoli,trees_blocking_sidewalk,1,0.02,2.0,0.8,trees growing close to the sidewalk
+Ilioupoli,trees_obscuring_view,1,0.02,2.0,0.8,trees partially block the view of the street.
+Ilioupoli,uneven_lighting,1,0.02,2.0,0.8,shadows cast by trees and buildings suggest uneven lighting.
+Kallithea,parked_cars,6,0.12,2.0,0.8000000000000002,cars parked along both sides of the street. | cars parked along both sides of the street. | cars parked along both sides of the street. | cars parked along both sides of the street
+Kallithea,parked_cars_along_sidewalk,5,0.1,2.0,0.8,"cars parked along the sidewalk, partially obstructing pedestrian space. | cars parked along the sidewalk, obstructing pedestrian space. | cars parked close to the sidewalk, reducing pedestrian space | cars parked close to the sidewalk."
+Kallithea,parked_vehicle_on_sidewalk,5,0.1,2.0,0.8,"a red vehicle is parked partially on the sidewalk. | a scooter is parked on the sidewalk next to a car. | cars parked along the sidewalk, partially blocking pedestrian access. | a red car is parked partially on the sidewalk."
+Kallithea,parked_cars_on_sidewalk,4,0.08,2.0,0.8,"cars parked along the sidewalk, obstructing pedestrian access | cars parked along the sidewalk, partially obstructing pedestrian access | cars parked close to the sidewalk. | cars parked close to the sidewalk, partially obstructing pedestrian access"
+Kallithea,parked_cars_blocking_sidewalk,3,0.06,2.0,0.8000000000000002,"cars parked close to the edge of the sidewalk. | cars parked along the sidewalk, partially obstructing pedestrian access. | cars parked close to the edge of the sidewalk."
+Kallithea,graffiti_on_wall,2,0.04,2.0,0.8,visible graffiti on the wall of the building | green graffiti on wall
+Kallithea,graffiti_on_walls,2,0.04,2.0,0.8,graffiti visible on the wall behind the trees | colorful graffiti on the side of a building
+Kallithea,parked_cars_obstructing_view,2,0.04,2.0,0.8,cars parked along both sides of the street partially block the view | cars partially block the view of the storefront.
+Kallithea,uneven_pavement,2,0.04,2.0,0.7,slight unevenness in the road surface | slight unevenness in the road surface visible.
+Kallithea,boarded_up_windows,1,0.02,2.0,0.8,windows covered with wooden boards
+Kallithea,buildings_with_wear,1,0.02,2.0,0.8,"buildings show signs of wear and tear, such as peeling paint and damaged facades."
+Kallithea,closed_restaurant,1,0.02,2.0,0.8,the restaurant 'Tony's' is closed with no activity visible inside.
+Kallithea,closed_windows,1,0.02,2.0,0.8,windows covered with brown shutters
+Kallithea,cluttered_entryway,1,0.02,2.0,0.8,motorcycle partially obstructing entrance.
+Kallithea,cluttered_parking_spaces,1,0.02,2.0,0.8,"Multiple vehicles parked close to each other, partially obstructing the sidewalk."
+Kallithea,cluttered_storefront,1,0.02,2.0,0.8,items and bags scattered outside storefront.
+Kallithea,cluttered_storefronts,1,0.02,2.0,0.8,storefronts have visible signs and advertisements.
+Kallithea,debris_scattered,1,0.02,2.0,0.8,construction debris and materials scattered around the site.
+Kallithea,dumpster_on_sidewalk,1,0.02,2.0,0.8,a large yellow dumpster partially obstructing the sidewalk.
+Kallithea,fence_needs_maintenance,1,0.02,2.0,0.8,fence appears rusty and worn out.
+Kallithea,garage_door_closed,1,0.02,2.0,0.8,The garage door is closed.
+Kallithea,garbage_on_sidewalk,1,0.02,2.0,0.8,garbage bags and debris near storefront entrance.
+Kallithea,graffiti_on_building,1,0.02,2.0,0.8,graffiti on building facade
+Kallithea,graffiti_on_container,1,0.02,2.0,0.8,Graffiti visible on a container near the entrance.
+Kallithea,graffiti_on_facade,1,0.02,2.0,0.8,green graffiti on the wall
+Kallithea,graffiti_on_storefront,1,0.02,2.0,0.8,graffiti on storefront window.
+Kallithea,motorcycle_blocked_entry,1,0.02,2.0,0.8,motorcycle parked partially blocking pedestrian entry.
+Kallithea,obstructed_pedestrian_path,1,0.02,2.0,0.8,construction materials and scaffolding block pedestrian walkway.
+Kallithea,obstructed_view,1,0.02,2.0,0.8,green foliage partially obscures the view of the street and buildings
+Kallithea,over_parking,1,0.02,2.0,0.8,cars parked along both sides of the street
+Kallithea,overgrown_vegetation,1,0.02,2.0,0.8,trees and bushes are overgrown near the fence.
+Kallithea,overhanging_trees,1,0.02,2.0,0.8,trees partially obstructing the view and sidewalk
+Kallithea,overhead_wires,1,0.02,2.0,0.8,multiple overhead power lines crossing the street.
+Kallithea,parked_cars_blocking_access,1,0.02,2.0,0.8,cars parked directly in front of the store entrance.
+Kallithea,parked_cars_blocking_sidewalks,1,0.02,2.0,0.8,cars parked along both sides of the street close to the curb
+Kallithea,parked_cars_in_front,1,0.02,2.0,0.8,cars parked in front of building
+Kallithea,parked_vehicle,1,0.02,2.0,0.8,cars parked along both sides of the street.
+Kallithea,parked_vehicle_obstructing_pavement,1,0.02,2.0,0.8,silver car parked close to curb.
+Kallithea,parked_vehicle_obstructing_view,1,0.02,2.0,0.8,cars and motorcycles parked along the curb.
+Kallithea,parking_issues,1,0.02,2.0,0.8,"cars are parked close to the curb, partially obstructing the sidewalk."
+Kallithea,shadow_casting_trees,1,0.02,2.0,0.8,trees casting shadows on the road
+Kallithea,stop_sign_missing,1,0.02,2.0,0.8,stop sign is present but may be missing its pole.
+Kallithea,traffic_light_missing,1,0.02,2.0,0.8,traffic light pole without a light
+Kallithea,traffic_lights,1,0.02,2.0,0.8,traffic lights present at intersections.
+Kallithea,trash_bins,1,0.02,2.0,0.8,blue trash bins placed on the right side of the street.
+Kallithea,tree_blockage,1,0.02,2.0,0.8,"trees are growing close to the sidewalk, partially obstructing pedestrian access."
+Kallithea,tree_obscuring_view,1,0.02,2.0,0.8,tree branches partially cover the view of the garage doors
+Kallithea,tree_overhanging_curb,1,0.02,2.0,0.8,trees overhang the sidewalk and street.
+Kallithea,tree_shadows,1,0.02,2.0,0.8,trees casting shadows on the road.
+Kallithea,trees_block_view,1,0.02,2.0,0.8,trees are tall and partially obscure the view of the street.
+Kallithea,trees_blocking_sidewalks,1,0.02,2.0,0.8,trees overhanging the sidewalks.
+Kallithea,trees_obscuring_view,1,0.02,2.0,0.8,trees on both sides of the street partially obscure the view
+Kallithea,window_covered,1,0.02,2.0,0.8,The window is covered with a wooden board.
+Kallithea,tree_cover,1,0.02,1.0,0.9,"trees line the street, providing shade"
+Marousi,uneven_pavement,9,0.18,2.0,0.7444444444444445,slight unevenness visible in the road surface | small patches of uneven pavement near the curb. | slight unevenness in the road surface near the curb. | slight unevenness visible in the road surface.
+Marousi,overgrown_vegetation,6,0.12,1.8333333333333333,0.7666666666666667,overgrown bushes along the sidewalk | trees and bushes appear to be overgrown along the sidewalk. | vegetation growing near the wall on the right | trees and bushes appear to be overgrown near the fence.
+Marousi,traffic_congestion,5,0.1,2.0,0.8,"multiple vehicles waiting at a roundabout. | multiple vehicles parked and some moving, indicating congestion. | cars are parked along both sides of the road. | multiple vehicles waiting at a traffic light"
+Marousi,parked_cars,5,0.1,1.8,0.8,a few parked cars along the right side of the road. | cars parked along the side of the road. | cars parked on both sides of the street. | cars parked along both sides of the street
+Marousi,cracked_pavement,3,0.06,2.0,0.8000000000000002,visible cracks in the road surface | visible cracks in the pavement near the curb. | small cracks visible in the road surface
+Marousi,parked_cars_on_sidewalk,3,0.06,2.0,0.8000000000000002,cars parked partially on the sidewalk. | cars parked along the sidewalk partially obstructing the view. | cars parked partially on the sidewalk.
+Marousi,double_parked_car,2,0.04,2.0,0.8,"a car parked on the right side of the road. | a car is parked on the side of the road, partially obstructing the lane."
+Marousi,graffiti_on_wall,2,0.04,2.0,0.8,red graffiti on white wall | graffiti on the wall to the right
+Marousi,overgrown_grass,2,0.04,2.0,0.8,grass growing over the curb and sidewalk. | grass growing near the sidewalk
+Marousi,parked_cars_along_sidewalk,2,0.04,2.0,0.8,"cars parked close to the sidewalk on both sides. | cars are parked close to the sidewalk, partially blocking it."
+Marousi,parked_cars_blocking_sidewalk,2,0.04,2.0,0.8,cars parked close to the sidewalk. | cars parked close to the sidewalk.
+Marousi,poor_pavement_condition,2,0.04,2.0,0.7,pavement appears slightly worn and uneven in places. | uneven pavement surface near the curb.
+Marousi,potential_litter,2,0.04,2.0,0.7,small debris can be seen on the ground near the sidewalk. | some areas near the curb may have small debris or litter.
+Marousi,uneven_curb,2,0.04,2.0,0.8,slight unevenness at the curb where the van is parked. | slight unevenness at the curb edge
+Marousi,wet_road_surface,2,0.04,2.0,0.8,"road appears wet, likely due to recent rain | road appears wet and reflective"
+Marousi,overcast_weather,2,0.04,1.5,0.75,"sky is filled with clouds, suggesting overcast weather | sky is filled with clouds, suggesting recent or ongoing rain"
+Marousi,broken_glass_on_ground,1,0.02,2.0,0.7,small broken glass pieces near sidewalk
+Marousi,construction_barrier,1,0.02,2.0,0.8,red construction barriers on the left side of the road.
+Marousi,construction_barriers,1,0.02,2.0,0.8,red and white construction barriers placed along the road.
+Marousi,debris_on_sidewalk,1,0.02,2.0,0.8,large pile of debris near the sidewalk.
+Marousi,garbage_dumped_outside,1,0.02,2.0,0.8,dumpster overflowing with trash near sidewalk.
+Marousi,no_crosswalk,1,0.02,2.0,0.7,pedestrian crossing sign is present but no actual crosswalk is visible.
+Marousi,obstructed_view,1,0.02,2.0,0.8,railings partially obscure the view of the building.
+Marousi,overgrown_bushes,1,0.02,2.0,0.8,bushes near the road are overgrown
+Marousi,overgrown_trees,1,0.02,2.0,0.8,trees near the sidewalk appear overgrown
+Marousi,overhanging_wires,1,0.02,2.0,0.8,wires hanging close to buildings and street
+Marousi,overhead_cable_management,1,0.02,2.0,0.8,"multiple overhead cables crossing above the road, potentially causing maintenance issues."
+Marousi,parked_car_obstructing_view,1,0.02,2.0,0.8,"a silver car is parked on the side of the road, partially obscuring the view of the street."
+Marousi,parked_cars_along_both_sides,1,0.02,2.0,0.8,cars are parked along both sides of the street.
+Marousi,parked_cars_alongside_road,1,0.02,2.0,0.8,cars parked along the roadside.
+Marousi,parked_cars_blocking_road,1,0.02,2.0,0.8,"cars are parked along both sides of the street, partially obstructing the road."
+Marousi,parked_cars_blocking_traffic,1,0.02,2.0,0.8,"cars parked on both sides of the street, potentially causing congestion"
+Marousi,pedestrian_barrier,1,0.02,2.0,0.8,concrete barrier separating sidewalk from road
+Marousi,poor_lighting,1,0.02,2.0,0.8,bright sunlight causing glare and shadows.
+Marousi,poor_road_markings,1,0.02,2.0,0.7,some road markings appear faded or unclear.
+Marousi,poor_road_surface,1,0.02,2.0,0.7,slight discoloration and texture variation on road surface
+Marousi,poor_signal_strength,1,0.02,2.0,0.7,"the traffic light signal is not clearly visible, possibly indicating a weak signal strength."
+Marousi,potential_traffic_flow,1,0.02,2.0,0.7,"a few vehicles are seen moving, suggesting possible congestion."
+Marousi,road_signs_missing,1,0.02,2.0,0.7,some road signs appear to be missing or not fully visible.
+Marousi,scaffolding_on_building,1,0.02,2.0,0.8,scaffolding on the left building suggests ongoing construction.
+Marousi,shadow_cast_by_trees,1,0.02,2.0,0.8,trees casting shadows over the road.
+Marousi,trash_bins_on_sidewalk,1,0.02,2.0,0.8,"green trash bins are placed close to the road, partially obstructing the sidewalk."
+Marousi,tree_shadows,1,0.02,2.0,0.8,trees casting shadows on the road.
+Marousi,trees_blocking_view,1,0.02,2.0,0.8,trees on both sides of the street partially block the view.
+Marousi,vegetation_encroachment,1,0.02,2.0,0.8,overgrown plants near the sidewalk
+Marousi,worn_sidewalk,1,0.02,2.0,0.8,sidewalk shows signs of wear and tear.
+Marousi,empty_right_side,1,0.02,1.0,0.7,right side of the road seems empty with no visible activity.
+Nea Smyrni,parked_cars,8,0.16,2.0,0.8,cars parked along both sides of the street. | cars parked along both sides of the street. | cars are parked along both sides of the street. | cars parked along the sides of the street
+Nea Smyrni,uneven_pavement,6,0.12,2.0,0.7833333333333333,slight unevenness in the sidewalk surface | slight unevenness in the pavement near the car. | slight unevenness in the pavement near the sidewalk. | uneven surface near car tire
+Nea Smyrni,parked_cars_blocking_sidewalk,5,0.1,2.0,0.8,"cars parked along the right side of the street close to the sidewalk | cars parked close to the sidewalk, partially obstructing pedestrian access. | cars parked close to the sidewalk, partially obstructing pedestrian access. | cars parked close to the curb, partially obstructing the sidewalk."
+Nea Smyrni,parked_cars_along_sidewalk,4,0.08,2.0,0.8,cars parked along the sidewalk near the curb. | cars parked along the right side of the street near the sidewalk. | cars parked along both sides of the street near the sidewalk. | cars parked along the sidewalk.
+Nea Smyrni,parked_vehicle,3,0.06,2.0,0.8000000000000002,two cars and a scooter are parked in front of the building. | cars parked along the street. | cars parked along the street
+Nea Smyrni,tree_blockage,3,0.06,2.0,0.8000000000000002,trees partially obstructing the view of the street. | trees partially obstructing the view of the street. | trees partially obstructing the view of the street.
+Nea Smyrni,building_wear,2,0.04,2.0,0.8,visible signs of aging and weathering on the buildings. | slight discoloration and wear on building facades
+Nea Smyrni,cracked_pavement,2,0.04,2.0,0.8,visible cracks in the sidewalk pavement | visible cracks in the pavement
+Nea Smyrni,overhanging_roof,2,0.04,2.0,0.8,roof overhangs into the street. | roof overhangs slightly into the street.
+Nea Smyrni,overhanging_wires,2,0.04,2.0,0.8,wires appear to be hanging over the road. | wires hanging above the street
+Nea Smyrni,parked_car,2,0.04,2.0,0.8,white car parked on the side of the road. | cars parked along the curb.
+Nea Smyrni,parked_cars_block_view,2,0.04,2.0,0.8,cars parked along the curb partially obstructing the view. | cars parked close to the curb partially obstructing the view.
+Nea Smyrni,parked_cars_on_sidewalk,2,0.04,2.0,0.8,"cars parked on the sidewalk | cars parked close to the sidewalk, partially blocking pedestrian access."
+Nea Smyrni,parked_vehicle_obstruction,2,0.04,2.0,0.8,cars parked close to the curb. | cars parked close to the sidewalk.
+Nea Smyrni,poor_pavement,2,0.04,2.0,0.7,pavement looks worn and uneven. | pavement looks worn and uneven.
+Nea Smyrni,tree_trunk_in_pavement,2,0.04,2.0,0.8,tree trunk partially obstructing pavement. | tree trunk partially obstructing the sidewalk
+Nea Smyrni,building_awning,1,0.02,2.0,0.8,awnings on the buildings are slightly worn.
+Nea Smyrni,building_condition,1,0.02,2.0,0.7,buildings show signs of wear and tear.
+Nea Smyrni,cluttered_parking_area,1,0.02,2.0,0.8,cars parked close to each other and trash bins near the curb.
+Nea Smyrni,construction_barriers,1,0.02,2.0,0.8,large metal barriers blocking part of the street
+Nea Smyrni,cracked_wall,1,0.02,2.0,0.8,The wall shows significant cracks and wear.
+Nea Smyrni,dirty_fence,1,0.02,2.0,0.8,fence looks dirty and could benefit from cleaning.
+Nea Smyrni,fire_hydrant_missing_cap,1,0.02,2.0,0.8,a fire hydrant without its cap on the sidewalk.
+Nea Smyrni,garbage_container_left_unattended,1,0.02,2.0,0.8,green trash bin left unattended
+Nea Smyrni,graffiti_on_buildings,1,0.02,2.0,0.8,graffiti visible on the side of a building.
+Nea Smyrni,graffiti_on_container,1,0.02,2.0,0.8,container covered with stickers and graffiti.
+Nea Smyrni,graffiti_on_wall,1,0.02,2.0,0.8,graffiti on the wall of the building on the right.
+Nea Smyrni,green_bin_on_sidewalk,1,0.02,2.0,0.8,green recycling bin placed on the sidewalk.
+Nea Smyrni,narrow_streets,1,0.02,2.0,0.7,"buildings are close to the road, limiting space."
+Nea Smyrni,no_entry_sign,1,0.02,2.0,0.8,red circular sign with a white line through a red arrow.
+Nea Smyrni,obstructed_view,1,0.02,2.0,0.8,cars parked close to the camera obstructing the view of the street
+Nea Smyrni,orange_cone_on_sidewalk,1,0.02,2.0,0.8,an orange traffic cone placed on the sidewalk near the curb.
+Nea Smyrni,overcrowded_parking,1,0.02,2.0,0.8,multiple cars parked along the narrow street.
+Nea Smyrni,overgrown_hedges,1,0.02,2.0,0.8,hedges appear overgrown and need trimming.
+Nea Smyrni,overgrown_vegetation,1,0.02,2.0,0.8,vegetation near the fence is overgrown.
+Nea Smyrni,parked_car_on_sidewalk,1,0.02,2.0,0.8,black car partially obstructing sidewalk.
+Nea Smyrni,parked_cars_blocking_road,1,0.02,2.0,0.8,"cars parked on both sides of the road, partially obstructing the lane"
+Nea Smyrni,parked_cars_obstructing_sightline,1,0.02,2.0,0.8,cars partially block view of the sidewalk.
+Nea Smyrni,parked_cars_obstructing_traffic,1,0.02,2.0,0.8,"cars parked along both sides of the street, partially obstructing the road."
+Nea Smyrni,potential_pavement_wear,1,0.02,2.0,0.7,slight discoloration and texture variation on the pavement.
+Nea Smyrni,trash_bins_outside,1,0.02,2.0,0.8,trash bins placed outside the designated area.
+Nea Smyrni,tree_cover,1,0.02,2.0,0.8,trees partially obscuring the view of the street
+Nea Smyrni,tree_root_protrusion,1,0.02,2.0,0.8,tree roots protruding through the pavement
+Nea Smyrni,tree_trunk_in_foreground,1,0.02,2.0,0.8,tree trunks partially obscure the view of the street.
+Nea Smyrni,tree_trunk_on_sidewalk,1,0.02,2.0,0.8,tree trunk partially obstructs sidewalk.
+Nea Smyrni,trees_block_view,1,0.02,2.0,0.8,"trees are growing close to the road, partially obscuring the view."
+Nea Smyrni,trees_blocking_view,1,0.02,2.0,0.8,trees partially obstructing the view of the street
+Nea Smyrni,trees_obscuring_view,1,0.02,2.0,0.8,trees on the right side of the street partially obscure the view.
+Nea Smyrni,vegetation_growth,1,0.02,2.0,0.8,Vegetation is growing over the fence and wall.
+Nea Smyrni,wall_wear,1,0.02,2.0,0.8,visible peeling paint on the wall.
+Peristeri,uneven_pavement,9,0.18,2.0,0.7666666666666667,slight unevenness in the pavement surface. | slight unevenness in the road surface | slight unevenness in the sidewalk surface | slight unevenness in the pavement near the curb.
+Peristeri,cracked_pavement,5,0.1,2.0,0.8,visible cracks in the pavement surface | visible cracks in the pavement | small cracks visible in the sidewalk | visible cracks in the road surface
+Peristeri,parked_cars,4,0.08,2.0,0.8,two cars parked on the side of the road | cars parked along both sides of the street. | cars are parked along both sides of the street. | cars parked along both sides of the street.
+Peristeri,broken_window,3,0.06,2.0,0.8000000000000002,broken window bars on upper floor. | window frame appears damaged. | shuttered window indicating potential damage
+Peristeri,double_parked_car,3,0.06,2.0,0.8000000000000002,"two cars parked close to each other on the left side. | a red car is parked partially behind another car. | cars parked on both sides of the street, some appear to be double-parked"
+Peristeri,parked_cars_along_sidewalk,3,0.06,2.0,0.8000000000000002,"cars parked close to the sidewalk. | cars parked close to the sidewalk, partially blocking it. | cars parked along the sidewalk."
+Peristeri,obstructed_view,2,0.04,2.0,0.8,vehicles parked on both sides of the storefront | a parked car is partially blocking the view of the street and surrounding area
+Peristeri,over_parking,2,0.04,2.0,0.8,"cars parked along both sides of the street, blocking sidewalks. | cars parked along both sides of the street."
+Peristeri,overhead_wires,2,0.04,2.0,0.8,multiple overhead wires crossing above the street. | multiple overhead power lines run across the street.
+Peristeri,parked_cars_blocking_sidewalk,2,0.04,2.0,0.8,cars parked close to the sidewalk. | cars parked along the curb close to the sidewalk.
+Peristeri,parked_cars_on_sidewalk,2,0.04,2.0,0.8,cars parked close to the edge of the sidewalk. | cars parked close to the sidewalk.
+Peristeri,overgrown_plants,2,0.04,1.5,0.75,plants growing through the pavement | plants growing on balconies and around building
+Peristeri,barred_windows,1,0.02,2.0,0.8,windows have metal bars covering them.
+Peristeri,broken_windows,1,0.02,2.0,0.8,windows with bars and missing glass
+Peristeri,building_fade,1,0.02,2.0,0.8,the building appears to be faded and weathered
+Peristeri,car_obstructing_view,1,0.02,2.0,0.8,"blue car parked at an angle, partially obscuring view"
+Peristeri,cluttered_curb,1,0.02,2.0,0.8,trash bin placed close to the curb.
+Peristeri,cluttered_power_lines,1,0.02,2.0,0.8,power lines running across the street.
+Peristeri,cluttered_sidewalk,1,0.02,2.0,0.8,parked cars and motorcycles close to the sidewalk.
+Peristeri,cracked_paint,1,0.02,2.0,0.8,visible cracks and peeling paint on building facade.
+Peristeri,damaged_paint,1,0.02,2.0,0.8,patches of missing paint on the wall
+Peristeri,exposed_concrete,1,0.02,2.0,0.8,concrete walls without finishing
+Peristeri,graffiti_on_wall,1,0.02,2.0,0.8,"large, colorful graffiti covering part of the wall"
+Peristeri,graffiti_on_walls,1,0.02,2.0,0.8,visible graffiti on the wall of the building.
+Peristeri,graffiti_on_windows,1,0.02,2.0,0.8,blue graffiti on window panes
+Peristeri,misaligned_signage,1,0.02,2.0,0.8,Signs appear misaligned and overlapping.
+Peristeri,missing_elements,1,0.02,2.0,0.8,uncompleted structure with exposed framework
+Peristeri,missing_fencing,1,0.02,2.0,0.8,fencing is missing at the entrance.
+Peristeri,overcrowded_parking,1,0.02,2.0,0.8,cars parked along both sides of the street.
+Peristeri,overgrown_grass,1,0.02,2.0,0.8,grass near the sidewalk is overgrown.
+Peristeri,overhead_power_lines,1,0.02,2.0,0.8,multiple power lines run across the street.
+Peristeri,overlapping_cables,1,0.02,2.0,0.8,multiple cables running across the street.
+Peristeri,parked_car_near_building,1,0.02,2.0,0.8,car parked close to building entrance
+Peristeri,parked_car_on_sidewalk,1,0.02,2.0,0.8,"a silver car is parked close to the curb, partially blocking the sidewalk."
+Peristeri,parked_cars_along_road,1,0.02,2.0,0.8,cars parked on both sides of the street.
+Peristeri,parked_cars_block_perspective,1,0.02,2.0,0.8,"cars parked close to the curb, partially obstructing the view"
+Peristeri,parked_cars_blocking_sidewalks,1,0.02,2.0,0.8,cars parked close to the sidewalk.
+Peristeri,parked_vehicle_obstructing_entry,1,0.02,2.0,0.8,a parked car partially obstructs the sidewalk entry
+Peristeri,parked_vehicles_on_sidewalk,1,0.02,2.0,0.8,motorcycles and scooters parked along the sidewalk.
+Peristeri,poor_lighting,1,0.02,2.0,0.7,dim lighting in the alleyway
+Peristeri,poor_road_markings,1,0.02,2.0,0.7,faint and unclear road markings
+Peristeri,poor_road_surface,1,0.02,2.0,0.7,slight unevenness in the road surface visible.
+Peristeri,scooter_on_sidewalk,1,0.02,2.0,0.8,"a red scooter is parked on the sidewalk, partially obstructing pedestrian access."
+Peristeri,stop_sign_missing,1,0.02,2.0,0.8,a stop sign is partially obscured by a trash bin.
+Peristeri,tree_shadows,1,0.02,2.0,0.8,trees casting shadows on the road.
+Peristeri,trees_blocking_sidewalks,1,0.02,2.0,0.8,trees partially obstructing the sidewalks.
+Peristeri,utility_poles_along_road,1,0.02,2.0,0.8,utility poles running along the center of the street.
+Peristeri,utility_poles_on_sidewalk,1,0.02,2.0,0.8,utility poles placed on the sidewalk.
+Peristeri,wall_wear,1,0.02,2.0,0.7,wall shows signs of wear and discoloration.
+Peristeri,wet_pavement,1,0.02,2.0,0.8,water droplets on pavement surface
+Peristeri,window_missing_covering,1,0.02,2.0,0.8,a window without a covering or curtain
+Peristeri,worn_fence,1,0.02,2.0,0.8,fence shows signs of wear and tear.
+Peristeri,parked_motorcycle,1,0.02,1.0,0.9,motorcycle parked on the right side of the street.
+Piraeus,uneven_pavement,8,0.16,2.0,0.7375,slight unevenness in the road surface near the car | slight unevenness in the sidewalk near the curb. | slight unevenness in the pavement near the sidewalk. | slight unevenness in the road surface.
+Piraeus,parked_cars,5,0.1,2.0,0.8,cars parked along the curb | two cars parked along the curb. | cars parked along both sides of the street. | cars parked along the curb.
+Piraeus,double_parked_car,4,0.08,2.0,0.8,"a red car is double-parked in front of another vehicle. | a car is parked partially across the road. | a blue car is parked on the right side of the street, partially blocking the sidewalk. | a car is parked partially across the road divider."
+Piraeus,graffiti_on_walls,4,0.08,2.0,0.8,Graffiti covering multiple walls. | visible graffiti on the walls | graffiti visible on walls and stairs | visible graffiti on walls
+Piraeus,cracked_pavement,3,0.06,2.0,0.7666666666666666,pavement shows signs of wear and tear. | visible cracks in the road surface | visible cracks on the pavement near the sidewalk.
+Piraeus,closed_storefronts,2,0.04,2.0,0.8,storefronts with closed shutters | some storefronts have closed shutters.
+Piraeus,obscured_view,2,0.04,2.0,0.8,trees partially block view of street and parked cars | trees partially block view of street and buildings
+Piraeus,parked_vehicle_obstruction,2,0.04,2.0,0.8,cars parked along the side of the road partially block the view | cars parked along both sides of the street.
+Piraeus,poor_lighting,2,0.04,2.0,0.8,"streetlights appear dim and not fully illuminating the road. | some areas have dim lighting, especially near the tram tracks."
+Piraeus,traffic_light_issue,2,0.04,2.0,0.8,"red lights visible indicating potential traffic congestion | red lights visible, possibly indicating traffic congestion"
+Piraeus,tram_tracks_in_dirt,2,0.04,2.0,0.7,"tram tracks appear to be surrounded by dirt, possibly indicating maintenance needs | tram tracks appear to be surrounded by dirt, not properly maintained"
+Piraeus,building_fade,1,0.02,2.0,0.8,visible wear and tear on the building's exterior walls.
+Piraeus,building_scaffolding,1,0.02,2.0,0.8,scaffolding on one of the buildings.
+Piraeus,cluttered_parking,1,0.02,2.0,0.8,boat box on top of car
+Piraeus,damaged_building,1,0.02,2.0,0.8,building facade with peeling paint and exposed structure
+Piraeus,debris_strewn_around,1,0.02,2.0,0.8,blue bags and other items near the dumpster
+Piraeus,dumpster_in_road,1,0.02,2.0,0.8,large metal dumpster partially blocking the sidewalk.
+Piraeus,garbage_bins_outside,1,0.02,2.0,0.8,green garbage bins placed outside the designated area.
+Piraeus,garbage_dumped_outside,1,0.02,2.0,0.8,garbage can overflowing with trash near the sidewalk
+Piraeus,graffiti_on_building,1,0.02,2.0,0.8,visible graffiti on the building facade
+Piraeus,graffiti_on_buildings,1,0.02,2.0,0.8,graffiti is visible on the walls of buildings.
+Piraeus,lack_of_greenery,1,0.02,2.0,0.8,trees are sparsely placed along the sidewalk
+Piraeus,motion_blur,1,0.02,2.0,0.8,"image shows significant motion blur, likely due to camera movement during capture"
+Piraeus,motorcycle_left_unattended,1,0.02,2.0,0.8,motorcycle parked haphazardly near the curb
+Piraeus,overcrowded_signage,1,0.02,2.0,0.8,"The signboard is densely packed with text, making it difficult to read."
+Piraeus,overgrown_trees,1,0.02,2.0,0.8,trees near the sidewalk appear overgrown.
+Piraeus,overgrown_vegetation,1,0.02,2.0,0.8,vegetation appears to be overgrown along the fence line
+Piraeus,overhanging_cable,1,0.02,2.0,0.8,cables hanging over the street
+Piraeus,overhanging_power_lines,1,0.02,2.0,0.7,power lines hanging low over the street.
+Piraeus,overhead_wires,1,0.02,2.0,0.8,multiple electrical wires run across the street above the buildings
+Piraeus,overloaded_parking,1,0.02,2.0,0.8,cars parked along both sides of the street.
+Piraeus,overloaded_power_lines,1,0.02,2.0,0.8,power lines crossing above the road.
+Piraeus,parked_car_in_no_parking_zone,1,0.02,2.0,0.8,red car parked near no parking sign
+Piraeus,parked_car_in_uneven_area,1,0.02,2.0,0.8,Blue car parked on uneven pavement.
+Piraeus,parked_car_on_sidewalk,1,0.02,2.0,0.8,cars parked close to the sidewalk.
+Piraeus,parked_cars_along_sidewalk,1,0.02,2.0,0.8,cars parked along the sidewalk
+Piraeus,parked_cars_block_pavement,1,0.02,2.0,0.8,"cars parked close to the sidewalk, partially blocking the pavement."
+Piraeus,parked_cars_blocking_road,1,0.02,2.0,0.8,cars parked on both sides of the street partially obstructing the road
+Piraeus,parked_cars_blocking_sidewalk,1,0.02,2.0,0.8,cars parked close to the sidewalk.
+Piraeus,parked_cars_obstructing_crosswalk,1,0.02,2.0,0.8,cars parked close to pedestrian crossing.
+Piraeus,parked_cars_obstructing_sidewalk,1,0.02,2.0,0.8,"cars parked close to the sidewalk, partially obstructing pedestrian space."
+Piraeus,parked_cars_on_sidewalk,1,0.02,2.0,0.8,"cars parked on the sidewalk, obstructing pedestrian access."
+Piraeus,parked_vehicle_blocking_sidewalk,1,0.02,2.0,0.8,cars parked close to the sidewalk.
+Piraeus,parked_vehicle_obstructing_sidewalk,1,0.02,2.0,0.8,a white vehicle partially obstructs the sidewalk
+Piraeus,parked_vehicle_obstructing_traffic,1,0.02,2.0,0.8,a truck is parked partially blocking the road.
+Piraeus,pedestrian_activity,1,0.02,2.0,0.8,a few pedestrians visible near the sidewalk.
+Piraeus,poor_pavement_condition,1,0.02,2.0,0.7,pavement looks uneven and possibly cracked in places.
+Piraeus,potential_traffic_congestion,1,0.02,2.0,0.7,traffic lights are visible and there are vehicles stopped at the intersection.
+Piraeus,traffic_light_signal,1,0.02,2.0,0.8,red light indicating traffic stop
+Piraeus,tram_tracks_in_way,1,0.02,2.0,0.8,tram tracks are prominent and may cause traffic delays.
+Piraeus,trash_bins_outside,1,0.02,2.0,0.8,trash bins are placed outside the designated area near the curb.
+Piraeus,tree_blockage,1,0.02,2.0,0.8,trees partially obscure the view of the street and buildings
+Piraeus,tree_cover,1,0.02,2.0,0.8,trees partially obscure the view of the building.
+Piraeus,unattended_trunk,1,0.02,2.0,0.8,a car trunk is open and unattended.
+Piraeus,worn_out_stairs,1,0.02,2.0,0.8,staircase appears worn out and uneven
+Zografou,uneven_pavement,9,0.18,2.0,0.7333333333333333,slight unevenness in the pavement near the curb | slight unevenness in the road surface | slight unevenness in the pavement surface. | slight unevenness in the pavement surface
+Zografou,overgrown_vegetation,8,0.16,2.0,0.8,vegetation along the sides of the road appears overgrown. | trees and bushes appear to be overgrown near the sidewalk. | trees and bushes appear to be overgrown along the sidewalk. | trees and bushes appear to be overgrown.
+Zografou,poor_road_markings,5,0.1,2.0,0.7,some road markings are faded or unclear. | some road markings are unclear or faded. | some road markings are unclear or faded. | yellow line faded near the curb
+Zografou,cracked_pavement,4,0.08,2.0,0.8,visible cracks in the pavement near the curb. | visible cracks in the pavement near the curb. | pavement appears to have cracks and uneven surfaces. | visible cracks in the pavement
+Zografou,parked_cars,3,0.06,2.0,0.8000000000000002,cars parked along both sides of the street. | cars parked along the sides of the street. | cars parked along both sides of the street
+Zografou,parked_cars_on_sidewalk,3,0.06,2.0,0.8000000000000002,cars parked partially on the sidewalk | cars parked along the sidewalk. | cars parked close to the sidewalk.
+Zografou,vegetation_overgrowth,3,0.06,2.0,0.8000000000000002,trees and bushes partially obscure sidewalks. | trees and bushes appear to be growing into the sidewalk. | overgrown bushes near the sidewalk
+Zografou,cluttered_area,2,0.04,2.0,0.7,"green trash bins are placed close to the sidewalk, potentially blocking pedestrian access. | clothes hanging outside on the left side."
+Zografou,parked_vehicle,2,0.04,2.0,0.8,a motorcycle is parked on the left side of the street. | a motorcycle is parked on the right side of the road.
+Zografou,cluttered_parking,1,0.02,2.0,0.8,two cars and a scooter parked close together.
+Zografou,covered_car,1,0.02,2.0,0.8,a car is covered with a white tarpaulin.
+Zografou,double_parked_car,1,0.02,2.0,0.8,"a silver car is parked partially across the street, blocking part of the sidewalk"
+Zografou,dry_vegetation,1,0.02,2.0,0.8,trees and shrubs appear dry and lack greenery.
+Zografou,graffiti_on_fence,1,0.02,2.0,0.8,red graffiti on fence near crosswalk.
+Zografou,motion_blur,1,0.02,2.0,0.8,"vehicles appear blurred due to motion, suggesting traffic flow."
+Zografou,obstructed_view,1,0.02,2.0,0.8,cars partially block the view of the street
+Zografou,overcrowded_parking,1,0.02,2.0,0.8,cars parked closely together along the side of the road.
+Zografou,overcrowded_shops,1,0.02,2.0,0.8,shops have multiple people standing outside.
+Zografou,overexposed_areas,1,0.02,2.0,0.8,bright sunlight causing overexposure in parts of the image.
+Zografou,overfilled_trash_bin,1,0.02,2.0,0.8,trash bin overflowing with waste.
+Zografou,overgrown_bushes,1,0.02,2.0,0.8,bushes need trimming to maintain neat appearance
+Zografou,overgrown_plants,1,0.02,2.0,0.8,plants growing over the fence
+Zografou,overgrown_trees,1,0.02,2.0,0.8,trees partially obscure the view of the building.
+Zografou,overhanging_foliage,1,0.02,2.0,0.8,foliage partially obscures the view of the shop entrance
+Zografou,overhanging_vegetation,1,0.02,2.0,0.8,vegetation extends into the sidewalk area.
+Zografou,parked_car_covered,1,0.02,2.0,0.8,car covered with a tarp near building
+Zografou,parked_car_obstructing_view,1,0.02,2.0,0.8,black car partially obscures the view of the street and building facade
+Zografou,parked_cars_block_view,1,0.02,2.0,0.8,cars partially obstruct the view of the road.
+Zografou,parked_cars_blocking_road,1,0.02,2.0,0.8,"cars are parked close to the curb, partially obstructing the road."
+Zografou,parked_cars_blocking_sidewalk,1,0.02,2.0,0.8,cars parked close to the edge of the sidewalk
+Zografou,parked_cars_obstructing_view,1,0.02,2.0,0.8,cars parked along both sides of the street partially obscure the view.
+Zografou,poor_lighting,1,0.02,2.0,0.8,streetlights are on but not evenly distributed
+Zografou,poor_litter_control,1,0.02,2.0,0.7,some litter spots visible on the ground.
+Zografou,poor_sidewalk_lighting,1,0.02,2.0,0.7,"sidewalks appear dimly lit, possibly due to insufficient streetlights."
+Zografou,potential_debris_on_sidewalk,1,0.02,2.0,0.7,small objects on sidewalk near green pole.
+Zografou,potential_litter,1,0.02,2.0,0.7,small patches of debris may be present on the ground.
+Zografou,potential_littering,1,0.02,2.0,0.7,empty road with no visible trash.
+Zografou,potential_missing_road_markings,1,0.02,2.0,0.7,"road markings are not clearly visible, possibly indicating a need for maintenance."
+Zografou,shadow_casting_trees,1,0.02,2.0,0.8,trees casting shadows over parts of the road.
+Zografou,shadow_coverage,1,0.02,2.0,0.8,shadows cast by trees and poles partially obscuring the road.
+Zografou,shopfront_wear,1,0.02,2.0,0.8,some visible wear and tear on the shopfront
+Zografou,stop_sign_missing,1,0.02,2.0,0.8,a stop sign is present but appears to be missing its post.
+Zografou,tree_cover,1,0.02,2.0,0.8,trees partially shade the street
+Zografou,tree_overhanging_road,1,0.02,2.0,0.8,"trees overhang the road, potentially causing issues with visibility."
+Zografou,tree_trunk_covered,1,0.02,2.0,0.8,a tree trunk is partially covered by a white tarpaulin.
+Zografou,trees_blocking_sidewalk,1,0.02,2.0,0.8,trees partially obstructing the sidewalk.
+Zografou,trees_obstructing_sidewalk,1,0.02,2.0,0.8,trees growing close to the sidewalk.
+Zografou,vegetation_encroachment,1,0.02,2.0,0.8,trees and grass are growing close to the sidewalk

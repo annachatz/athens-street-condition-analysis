@@ -1,0 +1,1688 @@
+{
+  "raw_label_counts": {
+    "uneven_crosswalks": 1,
+    "traffic_light_issues": 1,
+    "uneven_seating_arrangement": 1,
+    "graffiti_on_buildings": 13,
+    "parked_cars_blocking_sidewalk": 24,
+    "obstructed_path_by_scooters": 1,
+    "traffic_light_red_signal": 1,
+    "parked_car": 6,
+    "overgrown_bushes": 5,
+    "graffiti_on_walls": 10,
+    "parked_cars_along_sidewalk": 31,
+    "scattered_debris": 3,
+    "parked_cars_blocking_sidewalks": 5,
+    "uneven_pavement": 58,
+    "blurred_image": 3,
+    "parked_cars_along_sidewalks": 2,
+    "graffiti_on_building": 3,
+    "parked_car_blockage": 1,
+    "parked_vehicle_obstructing_view": 2,
+    "parked_vehicle_obstruction": 8,
+    "overgrown_vegetation": 34,
+    "overgrown_plants": 5,
+    "traffic_congestion": 9,
+    "cluttered_areas": 1,
+    "poor_sidewalk_maintenance": 1,
+    "cracked_pavement": 29,
+    "litter_bin_missing_cover": 1,
+    "parked_cars": 59,
+    "pedestrian_crosswalks": 1,
+    "graffiti_on_wall": 10,
+    "bare_trees": 1,
+    "parked_car_in_uneven_area": 1,
+    "traffic_light_signal": 1,
+    "double_parked_car": 13,
+    "parked_cars_block_pavement": 1,
+    "building_fade": 2,
+    "traffic_light_issue": 2,
+    "tram_tracks_in_dirt": 2,
+    "tree_blockage": 6,
+    "parked_cars_obstructing_sidewalk": 3,
+    "parked_vehicle_blocking_sidewalk": 1,
+    "unattended_trunk": 1,
+    "lack_of_greenery": 1,
+    "poor_lighting": 5,
+    "poor_pavement_condition": 4,
+    "overgrown_trees": 6,
+    "damaged_building": 1,
+    "debris_strewn_around": 1,
+    "parked_cars_obstructing_crosswalk": 1,
+    "overhanging_power_lines": 1,
+    "tree_cover": 4,
+    "overloaded_power_lines": 1,
+    "dumpster_in_road": 1,
+    "parked_vehicle_obstructing_sidewalk": 1,
+    "tram_tracks_in_way": 1,
+    "parked_cars_blocking_road": 6,
+    "motion_blur": 2,
+    "worn_out_stairs": 1,
+    "garbage_dumped_outside": 2,
+    "motorcycle_left_unattended": 1,
+    "parked_vehicle_obstructing_traffic": 1,
+    "garbage_bins_outside": 1,
+    "parked_cars_on_sidewalk": 34,
+    "closed_storefronts": 2,
+    "parked_car_on_sidewalk": 4,
+    "trash_bins_outside": 2,
+    "parked_car_in_no_parking_zone": 1,
+    "overhanging_cable": 1,
+    "cluttered_parking": 2,
+    "overloaded_parking": 1,
+    "building_scaffolding": 1,
+    "obscured_view": 2,
+    "potential_traffic_congestion": 1,
+    "overcrowded_signage": 1,
+    "overhead_wires": 6,
+    "pedestrian_activity": 2,
+    "parked_vehicle_on_sidewalk": 9,
+    "tree_shadows": 3,
+    "trees_block_view": 3,
+    "buildings_with_wear": 1,
+    "cluttered_entryway": 1,
+    "parked_vehicle_obstructing_pavement": 1,
+    "closed_restaurant": 1,
+    "cluttered_parking_spaces": 1,
+    "graffiti_on_container": 2,
+    "stop_sign_missing": 3,
+    "motorcycle_blocked_entry": 1,
+    "graffiti_on_storefront": 1,
+    "traffic_light_missing": 1,
+    "parked_vehicle": 6,
+    "trash_bins": 3,
+    "tree_obscuring_view": 1,
+    "parked_cars_blocking_access": 1,
+    "garage_door_closed": 1,
+    "window_covered": 1,
+    "parked_cars_obstructing_view": 3,
+    "trees_obscuring_view": 3,
+    "shadow_casting_trees": 3,
+    "tree_overhanging_curb": 1,
+    "boarded_up_windows": 1,
+    "graffiti_on_facade": 1,
+    "obstructed_pedestrian_path": 1,
+    "debris_scattered": 1,
+    "obstructed_view": 7,
+    "overhanging_trees": 1,
+    "parked_cars_in_front": 1,
+    "fence_needs_maintenance": 1,
+    "cluttered_storefronts": 1,
+    "parking_issues": 1,
+    "garbage_on_sidewalk": 1,
+    "cluttered_storefront": 2,
+    "dumpster_on_sidewalk": 2,
+    "traffic_lights": 1,
+    "closed_windows": 1,
+    "trees_blocking_sidewalks": 6,
+    "over_parking": 4,
+    "parked_cars_obstructing_sightline": 1,
+    "narrow_streets": 2,
+    "overcrowded_parking": 3,
+    "building_wear": 2,
+    "building_condition": 2,
+    "overhanging_roof": 2,
+    "poor_pavement": 2,
+    "building_awning": 1,
+    "trees_blocking_view": 7,
+    "tree_trunk_in_pavement": 2,
+    "potential_pavement_wear": 1,
+    "overhanging_wires": 4,
+    "cracked_wall": 1,
+    "vegetation_growth": 1,
+    "parked_cars_block_view": 6,
+    "tree_trunk_in_foreground": 1,
+    "wall_wear": 2,
+    "orange_cone_on_sidewalk": 1,
+    "fire_hydrant_missing_cap": 1,
+    "tree_trunk_on_sidewalk": 1,
+    "overgrown_hedges": 2,
+    "dirty_fence": 1,
+    "cluttered_parking_area": 1,
+    "parked_cars_obstructing_traffic": 2,
+    "garbage_container_left_unattended": 1,
+    "green_bin_on_sidewalk": 1,
+    "tree_root_protrusion": 1,
+    "construction_barriers": 2,
+    "no_entry_sign": 1,
+    "vegetation_overgrowth": 4,
+    "broken_pavement": 1,
+    "unsecured_garage_doors": 1,
+    "utility_poles_on_sidewalk": 2,
+    "trees_along_sidewalk": 1,
+    "uneven_curb": 5,
+    "broken_sidewalk_section": 1,
+    "overhanging_object": 1,
+    "potential_debris": 1,
+    "construction_scaffolding": 1,
+    "unpainted_tree_trunks": 1,
+    "trash_bins_missing_labels": 1,
+    "utility_poles": 2,
+    "missing_curb_stones": 1,
+    "parking_density_high": 1,
+    "curb_too_close_to_cars": 1,
+    "parked_cars_too_close_to_road": 1,
+    "utility_poles_close_to_road": 1,
+    "trees_casting_shadows": 1,
+    "missing_curb": 3,
+    "parked_vehicle_blockage": 1,
+    "tree_overhanging": 2,
+    "shade_issues": 1,
+    "sunlight_blockage": 1,
+    "open_gate": 1,
+    "debris_on_road": 1,
+    "broken_glass_on_ground": 1,
+    "wet_road_surface": 2,
+    "overcast_weather": 2,
+    "road_signs_missing": 1,
+    "scaffolding_on_building": 1,
+    "empty_right_side": 1,
+    "parked_cars_blocking_traffic": 1,
+    "no_crosswalk": 1,
+    "construction_barrier": 1,
+    "parked_cars_along_both_sides": 1,
+    "vegetation_encroachment": 2,
+    "overgrown_grass": 4,
+    "potential_litter": 3,
+    "potential_traffic_flow": 1,
+    "poor_signal_strength": 1,
+    "poor_road_markings": 7,
+    "overhead_cable_management": 1,
+    "trash_bins_on_sidewalk": 2,
+    "pedestrian_barrier": 1,
+    "debris_on_sidewalk": 1,
+    "worn_sidewalk": 1,
+    "poor_road_surface": 4,
+    "parked_cars_alongside_road": 1,
+    "shadow_cast_by_trees": 1,
+    "parked_car_obstructing_view": 3,
+    "misaligned_signage": 1,
+    "overlapping_cables": 1,
+    "car_obstructing_view": 1,
+    "graffiti_on_windows": 1,
+    "broken_windows": 1,
+    "parked_vehicles_on_sidewalk": 1,
+    "cracked_paint": 1,
+    "broken_window": 5,
+    "cluttered_sidewalk": 1,
+    "cluttered_curb": 1,
+    "window_missing_covering": 1,
+    "parked_cars_along_road": 1,
+    "utility_poles_along_road": 1,
+    "wet_pavement": 1,
+    "parked_car_near_building": 1,
+    "missing_fencing": 1,
+    "exposed_concrete": 1,
+    "missing_elements": 1,
+    "scooter_on_sidewalk": 1,
+    "parked_vehicle_obstructing_entry": 1,
+    "cluttered_power_lines": 1,
+    "barred_windows": 1,
+    "damaged_paint": 1,
+    "worn_fence": 1,
+    "overhead_power_lines": 1,
+    "parked_motorcycle": 1,
+    "parked_cars_block_perspective": 1,
+    "broken_fencing": 1,
+    "abandoned_debris": 1,
+    "parked_car_block_view": 1,
+    "overhanging_tree_branches": 1,
+    "poor_signage": 1,
+    "trees_blocking_sidewalk": 4,
+    "overhanging_railing": 1,
+    "graffiti_on_window": 1,
+    "reflective_surface_issues": 1,
+    "traffic_light": 1,
+    "tree_shadows_on_pavement": 5,
+    "overexposed_image": 1,
+    "poor_awning_condition": 1,
+    "narrow_road": 1,
+    "unlevel_pavement": 1,
+    "potential_safety_concern": 1,
+    "potential_littering": 1,
+    "dry_vegetation": 1,
+    "potential_missing_road_markings": 1,
+    "overfilled_trash_bin": 1,
+    "overhanging_foliage": 1,
+    "shopfront_wear": 1,
+    "covered_car": 1,
+    "tree_trunk_covered": 1,
+    "cluttered_area": 2,
+    "tree_overhanging_road": 1,
+    "poor_litter_control": 1,
+    "graffiti_on_fence": 1,
+    "potential_debris_on_sidewalk": 1,
+    "parked_car_covered": 1,
+    "overcrowded_shops": 1,
+    "trees_obstructing_sidewalk": 1,
+    "overhanging_vegetation": 1,
+    "poor_sidewalk_lighting": 1,
+    "overexposed_areas": 1,
+    "shadow_coverage": 1,
+    "cluttered_sidewalks": 2,
+    "parked_cars_blocking_view": 2,
+    "trash_bin_on_curb": 1,
+    "slight_overgrowth": 1,
+    "tree_branches_overhanging": 1,
+    "obstructed_view_by_trees": 1,
+    "peeling_paint": 1,
+    "poor_visibility": 1,
+    "littered_area": 1,
+    "graffiti_on_bins": 1,
+    "parked_car_obstructing_pavement": 1,
+    "cluttered_balconies": 1,
+    "parked_vehicles": 1,
+    "potential_electrical_hazard": 1,
+    "overgrown_vegetation_right_side": 1,
+    "stop_sign_obscured_by_trees": 1,
+    "garage_cover_missing": 1,
+    "parked_cars_too_close_to_curbs": 1,
+    "trash_bins_out_of_place": 1,
+    "building_balconies": 1,
+    "uneven_lighting": 1
+  },
+  "canonical_categories": [
+    {
+      "canonical": "uneven_crosswalks",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light_issues",
+      "description": ""
+    },
+    {
+      "canonical": "uneven_seating_arrangement",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_buildings",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "obstructed_path_by_scooters",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light_red_signal",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_bushes",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_walls",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_along_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "scattered_debris",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_sidewalks",
+      "description": ""
+    },
+    {
+      "canonical": "uneven_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "blurred_image",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_along_sidewalks",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_building",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_blockage",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstructing_view",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstruction",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_vegetation",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_plants",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_congestion",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_areas",
+      "description": ""
+    },
+    {
+      "canonical": "poor_sidewalk_maintenance",
+      "description": ""
+    },
+    {
+      "canonical": "cracked_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "litter_bin_missing_cover",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars",
+      "description": ""
+    },
+    {
+      "canonical": "pedestrian_crosswalks",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_wall",
+      "description": ""
+    },
+    {
+      "canonical": "bare_trees",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_in_uneven_area",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light_signal",
+      "description": ""
+    },
+    {
+      "canonical": "double_parked_car",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_block_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "building_fade",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light_issue",
+      "description": ""
+    },
+    {
+      "canonical": "tram_tracks_in_dirt",
+      "description": ""
+    },
+    {
+      "canonical": "tree_blockage",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_obstructing_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_blocking_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "unattended_trunk",
+      "description": ""
+    },
+    {
+      "canonical": "lack_of_greenery",
+      "description": ""
+    },
+    {
+      "canonical": "poor_lighting",
+      "description": ""
+    },
+    {
+      "canonical": "poor_pavement_condition",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_trees",
+      "description": ""
+    },
+    {
+      "canonical": "damaged_building",
+      "description": ""
+    },
+    {
+      "canonical": "debris_strewn_around",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_obstructing_crosswalk",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_power_lines",
+      "description": ""
+    },
+    {
+      "canonical": "tree_cover",
+      "description": ""
+    },
+    {
+      "canonical": "overloaded_power_lines",
+      "description": ""
+    },
+    {
+      "canonical": "dumpster_in_road",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstructing_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "tram_tracks_in_way",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_road",
+      "description": ""
+    },
+    {
+      "canonical": "motion_blur",
+      "description": ""
+    },
+    {
+      "canonical": "worn_out_stairs",
+      "description": ""
+    },
+    {
+      "canonical": "garbage_dumped_outside",
+      "description": ""
+    },
+    {
+      "canonical": "motorcycle_left_unattended",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstructing_traffic",
+      "description": ""
+    },
+    {
+      "canonical": "garbage_bins_outside",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "closed_storefronts",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bins_outside",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_in_no_parking_zone",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_cable",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_parking",
+      "description": ""
+    },
+    {
+      "canonical": "overloaded_parking",
+      "description": ""
+    },
+    {
+      "canonical": "building_scaffolding",
+      "description": ""
+    },
+    {
+      "canonical": "obscured_view",
+      "description": ""
+    },
+    {
+      "canonical": "potential_traffic_congestion",
+      "description": ""
+    },
+    {
+      "canonical": "overcrowded_signage",
+      "description": ""
+    },
+    {
+      "canonical": "overhead_wires",
+      "description": ""
+    },
+    {
+      "canonical": "pedestrian_activity",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "tree_shadows",
+      "description": ""
+    },
+    {
+      "canonical": "trees_block_view",
+      "description": ""
+    },
+    {
+      "canonical": "buildings_with_wear",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_entryway",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstructing_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "closed_restaurant",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_parking_spaces",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_container",
+      "description": ""
+    },
+    {
+      "canonical": "stop_sign_missing",
+      "description": ""
+    },
+    {
+      "canonical": "motorcycle_blocked_entry",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_storefront",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light_missing",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bins",
+      "description": ""
+    },
+    {
+      "canonical": "tree_obscuring_view",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_access",
+      "description": ""
+    },
+    {
+      "canonical": "garage_door_closed",
+      "description": ""
+    },
+    {
+      "canonical": "window_covered",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_obstructing_view",
+      "description": ""
+    },
+    {
+      "canonical": "trees_obscuring_view",
+      "description": ""
+    },
+    {
+      "canonical": "shadow_casting_trees",
+      "description": ""
+    },
+    {
+      "canonical": "tree_overhanging_curb",
+      "description": ""
+    },
+    {
+      "canonical": "boarded_up_windows",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_facade",
+      "description": ""
+    },
+    {
+      "canonical": "obstructed_pedestrian_path",
+      "description": ""
+    },
+    {
+      "canonical": "debris_scattered",
+      "description": ""
+    },
+    {
+      "canonical": "obstructed_view",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_trees",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_in_front",
+      "description": ""
+    },
+    {
+      "canonical": "fence_needs_maintenance",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_storefronts",
+      "description": ""
+    },
+    {
+      "canonical": "parking_issues",
+      "description": ""
+    },
+    {
+      "canonical": "garbage_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_storefront",
+      "description": ""
+    },
+    {
+      "canonical": "dumpster_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_lights",
+      "description": ""
+    },
+    {
+      "canonical": "closed_windows",
+      "description": ""
+    },
+    {
+      "canonical": "trees_blocking_sidewalks",
+      "description": ""
+    },
+    {
+      "canonical": "over_parking",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_obstructing_sightline",
+      "description": ""
+    },
+    {
+      "canonical": "narrow_streets",
+      "description": ""
+    },
+    {
+      "canonical": "overcrowded_parking",
+      "description": ""
+    },
+    {
+      "canonical": "building_wear",
+      "description": ""
+    },
+    {
+      "canonical": "building_condition",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_roof",
+      "description": ""
+    },
+    {
+      "canonical": "poor_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "building_awning",
+      "description": ""
+    },
+    {
+      "canonical": "trees_blocking_view",
+      "description": ""
+    },
+    {
+      "canonical": "tree_trunk_in_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "potential_pavement_wear",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_wires",
+      "description": ""
+    },
+    {
+      "canonical": "cracked_wall",
+      "description": ""
+    },
+    {
+      "canonical": "vegetation_growth",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_block_view",
+      "description": ""
+    },
+    {
+      "canonical": "tree_trunk_in_foreground",
+      "description": ""
+    },
+    {
+      "canonical": "wall_wear",
+      "description": ""
+    },
+    {
+      "canonical": "orange_cone_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "fire_hydrant_missing_cap",
+      "description": ""
+    },
+    {
+      "canonical": "tree_trunk_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_hedges",
+      "description": ""
+    },
+    {
+      "canonical": "dirty_fence",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_parking_area",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_obstructing_traffic",
+      "description": ""
+    },
+    {
+      "canonical": "garbage_container_left_unattended",
+      "description": ""
+    },
+    {
+      "canonical": "green_bin_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "tree_root_protrusion",
+      "description": ""
+    },
+    {
+      "canonical": "construction_barriers",
+      "description": ""
+    },
+    {
+      "canonical": "no_entry_sign",
+      "description": ""
+    },
+    {
+      "canonical": "vegetation_overgrowth",
+      "description": ""
+    },
+    {
+      "canonical": "broken_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "unsecured_garage_doors",
+      "description": ""
+    },
+    {
+      "canonical": "utility_poles_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "trees_along_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "uneven_curb",
+      "description": ""
+    },
+    {
+      "canonical": "broken_sidewalk_section",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_object",
+      "description": ""
+    },
+    {
+      "canonical": "potential_debris",
+      "description": ""
+    },
+    {
+      "canonical": "construction_scaffolding",
+      "description": ""
+    },
+    {
+      "canonical": "unpainted_tree_trunks",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bins_missing_labels",
+      "description": ""
+    },
+    {
+      "canonical": "utility_poles",
+      "description": ""
+    },
+    {
+      "canonical": "missing_curb_stones",
+      "description": ""
+    },
+    {
+      "canonical": "parking_density_high",
+      "description": ""
+    },
+    {
+      "canonical": "curb_too_close_to_cars",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_too_close_to_road",
+      "description": ""
+    },
+    {
+      "canonical": "utility_poles_close_to_road",
+      "description": ""
+    },
+    {
+      "canonical": "trees_casting_shadows",
+      "description": ""
+    },
+    {
+      "canonical": "missing_curb",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_blockage",
+      "description": ""
+    },
+    {
+      "canonical": "tree_overhanging",
+      "description": ""
+    },
+    {
+      "canonical": "shade_issues",
+      "description": ""
+    },
+    {
+      "canonical": "sunlight_blockage",
+      "description": ""
+    },
+    {
+      "canonical": "open_gate",
+      "description": ""
+    },
+    {
+      "canonical": "debris_on_road",
+      "description": ""
+    },
+    {
+      "canonical": "broken_glass_on_ground",
+      "description": ""
+    },
+    {
+      "canonical": "wet_road_surface",
+      "description": ""
+    },
+    {
+      "canonical": "overcast_weather",
+      "description": ""
+    },
+    {
+      "canonical": "road_signs_missing",
+      "description": ""
+    },
+    {
+      "canonical": "scaffolding_on_building",
+      "description": ""
+    },
+    {
+      "canonical": "empty_right_side",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_traffic",
+      "description": ""
+    },
+    {
+      "canonical": "no_crosswalk",
+      "description": ""
+    },
+    {
+      "canonical": "construction_barrier",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_along_both_sides",
+      "description": ""
+    },
+    {
+      "canonical": "vegetation_encroachment",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_grass",
+      "description": ""
+    },
+    {
+      "canonical": "potential_litter",
+      "description": ""
+    },
+    {
+      "canonical": "potential_traffic_flow",
+      "description": ""
+    },
+    {
+      "canonical": "poor_signal_strength",
+      "description": ""
+    },
+    {
+      "canonical": "poor_road_markings",
+      "description": ""
+    },
+    {
+      "canonical": "overhead_cable_management",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bins_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "pedestrian_barrier",
+      "description": ""
+    },
+    {
+      "canonical": "debris_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "worn_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "poor_road_surface",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_alongside_road",
+      "description": ""
+    },
+    {
+      "canonical": "shadow_cast_by_trees",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_obstructing_view",
+      "description": ""
+    },
+    {
+      "canonical": "misaligned_signage",
+      "description": ""
+    },
+    {
+      "canonical": "overlapping_cables",
+      "description": ""
+    },
+    {
+      "canonical": "car_obstructing_view",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_windows",
+      "description": ""
+    },
+    {
+      "canonical": "broken_windows",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicles_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "cracked_paint",
+      "description": ""
+    },
+    {
+      "canonical": "broken_window",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_curb",
+      "description": ""
+    },
+    {
+      "canonical": "window_missing_covering",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_along_road",
+      "description": ""
+    },
+    {
+      "canonical": "utility_poles_along_road",
+      "description": ""
+    },
+    {
+      "canonical": "wet_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_near_building",
+      "description": ""
+    },
+    {
+      "canonical": "missing_fencing",
+      "description": ""
+    },
+    {
+      "canonical": "exposed_concrete",
+      "description": ""
+    },
+    {
+      "canonical": "missing_elements",
+      "description": ""
+    },
+    {
+      "canonical": "scooter_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicle_obstructing_entry",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_power_lines",
+      "description": ""
+    },
+    {
+      "canonical": "barred_windows",
+      "description": ""
+    },
+    {
+      "canonical": "damaged_paint",
+      "description": ""
+    },
+    {
+      "canonical": "worn_fence",
+      "description": ""
+    },
+    {
+      "canonical": "overhead_power_lines",
+      "description": ""
+    },
+    {
+      "canonical": "parked_motorcycle",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_block_perspective",
+      "description": ""
+    },
+    {
+      "canonical": "broken_fencing",
+      "description": ""
+    },
+    {
+      "canonical": "abandoned_debris",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_block_view",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_tree_branches",
+      "description": ""
+    },
+    {
+      "canonical": "poor_signage",
+      "description": ""
+    },
+    {
+      "canonical": "trees_blocking_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_railing",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_window",
+      "description": ""
+    },
+    {
+      "canonical": "reflective_surface_issues",
+      "description": ""
+    },
+    {
+      "canonical": "traffic_light",
+      "description": ""
+    },
+    {
+      "canonical": "tree_shadows_on_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "overexposed_image",
+      "description": ""
+    },
+    {
+      "canonical": "poor_awning_condition",
+      "description": ""
+    },
+    {
+      "canonical": "narrow_road",
+      "description": ""
+    },
+    {
+      "canonical": "unlevel_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "potential_safety_concern",
+      "description": ""
+    },
+    {
+      "canonical": "potential_littering",
+      "description": ""
+    },
+    {
+      "canonical": "dry_vegetation",
+      "description": ""
+    },
+    {
+      "canonical": "potential_missing_road_markings",
+      "description": ""
+    },
+    {
+      "canonical": "overfilled_trash_bin",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_foliage",
+      "description": ""
+    },
+    {
+      "canonical": "shopfront_wear",
+      "description": ""
+    },
+    {
+      "canonical": "covered_car",
+      "description": ""
+    },
+    {
+      "canonical": "tree_trunk_covered",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_area",
+      "description": ""
+    },
+    {
+      "canonical": "tree_overhanging_road",
+      "description": ""
+    },
+    {
+      "canonical": "poor_litter_control",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_fence",
+      "description": ""
+    },
+    {
+      "canonical": "potential_debris_on_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_covered",
+      "description": ""
+    },
+    {
+      "canonical": "overcrowded_shops",
+      "description": ""
+    },
+    {
+      "canonical": "trees_obstructing_sidewalk",
+      "description": ""
+    },
+    {
+      "canonical": "overhanging_vegetation",
+      "description": ""
+    },
+    {
+      "canonical": "poor_sidewalk_lighting",
+      "description": ""
+    },
+    {
+      "canonical": "overexposed_areas",
+      "description": ""
+    },
+    {
+      "canonical": "shadow_coverage",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_sidewalks",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_blocking_view",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bin_on_curb",
+      "description": ""
+    },
+    {
+      "canonical": "slight_overgrowth",
+      "description": ""
+    },
+    {
+      "canonical": "tree_branches_overhanging",
+      "description": ""
+    },
+    {
+      "canonical": "obstructed_view_by_trees",
+      "description": ""
+    },
+    {
+      "canonical": "peeling_paint",
+      "description": ""
+    },
+    {
+      "canonical": "poor_visibility",
+      "description": ""
+    },
+    {
+      "canonical": "littered_area",
+      "description": ""
+    },
+    {
+      "canonical": "graffiti_on_bins",
+      "description": ""
+    },
+    {
+      "canonical": "parked_car_obstructing_pavement",
+      "description": ""
+    },
+    {
+      "canonical": "cluttered_balconies",
+      "description": ""
+    },
+    {
+      "canonical": "parked_vehicles",
+      "description": ""
+    },
+    {
+      "canonical": "potential_electrical_hazard",
+      "description": ""
+    },
+    {
+      "canonical": "overgrown_vegetation_right_side",
+      "description": ""
+    },
+    {
+      "canonical": "stop_sign_obscured_by_trees",
+      "description": ""
+    },
+    {
+      "canonical": "garage_cover_missing",
+      "description": ""
+    },
+    {
+      "canonical": "parked_cars_too_close_to_curbs",
+      "description": ""
+    },
+    {
+      "canonical": "trash_bins_out_of_place",
+      "description": ""
+    },
+    {
+      "canonical": "building_balconies",
+      "description": ""
+    },
+    {
+      "canonical": "uneven_lighting",
+      "description": ""
+    }
+  ],
+  "mapping": {
+    "uneven_crosswalks": "uneven_crosswalks",
+    "traffic_light_issues": "traffic_light_issues",
+    "uneven_seating_arrangement": "uneven_seating_arrangement",
+    "graffiti_on_buildings": "graffiti_on_buildings",
+    "parked_cars_blocking_sidewalk": "parked_cars_blocking_sidewalk",
+    "obstructed_path_by_scooters": "obstructed_path_by_scooters",
+    "traffic_light_red_signal": "traffic_light_red_signal",
+    "parked_car": "parked_car",
+    "overgrown_bushes": "overgrown_bushes",
+    "graffiti_on_walls": "graffiti_on_walls",
+    "parked_cars_along_sidewalk": "parked_cars_along_sidewalk",
+    "scattered_debris": "scattered_debris",
+    "parked_cars_blocking_sidewalks": "parked_cars_blocking_sidewalks",
+    "uneven_pavement": "uneven_pavement",
+    "blurred_image": "blurred_image",
+    "parked_cars_along_sidewalks": "parked_cars_along_sidewalks",
+    "graffiti_on_building": "graffiti_on_building",
+    "parked_car_blockage": "parked_car_blockage",
+    "parked_vehicle_obstructing_view": "parked_vehicle_obstructing_view",
+    "parked_vehicle_obstruction": "parked_vehicle_obstruction",
+    "overgrown_vegetation": "overgrown_vegetation",
+    "overgrown_plants": "overgrown_plants",
+    "traffic_congestion": "traffic_congestion",
+    "cluttered_areas": "cluttered_areas",
+    "poor_sidewalk_maintenance": "poor_sidewalk_maintenance",
+    "cracked_pavement": "cracked_pavement",
+    "litter_bin_missing_cover": "litter_bin_missing_cover",
+    "parked_cars": "parked_cars",
+    "pedestrian_crosswalks": "pedestrian_crosswalks",
+    "graffiti_on_wall": "graffiti_on_wall",
+    "bare_trees": "bare_trees",
+    "parked_car_in_uneven_area": "parked_car_in_uneven_area",
+    "traffic_light_signal": "traffic_light_signal",
+    "double_parked_car": "double_parked_car",
+    "parked_cars_block_pavement": "parked_cars_block_pavement",
+    "building_fade": "building_fade",
+    "traffic_light_issue": "traffic_light_issue",
+    "tram_tracks_in_dirt": "tram_tracks_in_dirt",
+    "tree_blockage": "tree_blockage",
+    "parked_cars_obstructing_sidewalk": "parked_cars_obstructing_sidewalk",
+    "parked_vehicle_blocking_sidewalk": "parked_vehicle_blocking_sidewalk",
+    "unattended_trunk": "unattended_trunk",
+    "lack_of_greenery": "lack_of_greenery",
+    "poor_lighting": "poor_lighting",
+    "poor_pavement_condition": "poor_pavement_condition",
+    "overgrown_trees": "overgrown_trees",
+    "damaged_building": "damaged_building",
+    "debris_strewn_around": "debris_strewn_around",
+    "parked_cars_obstructing_crosswalk": "parked_cars_obstructing_crosswalk",
+    "overhanging_power_lines": "overhanging_power_lines",
+    "tree_cover": "tree_cover",
+    "overloaded_power_lines": "overloaded_power_lines",
+    "dumpster_in_road": "dumpster_in_road",
+    "parked_vehicle_obstructing_sidewalk": "parked_vehicle_obstructing_sidewalk",
+    "tram_tracks_in_way": "tram_tracks_in_way",
+    "parked_cars_blocking_road": "parked_cars_blocking_road",
+    "motion_blur": "motion_blur",
+    "worn_out_stairs": "worn_out_stairs",
+    "garbage_dumped_outside": "garbage_dumped_outside",
+    "motorcycle_left_unattended": "motorcycle_left_unattended",
+    "parked_vehicle_obstructing_traffic": "parked_vehicle_obstructing_traffic",
+    "garbage_bins_outside": "garbage_bins_outside",
+    "parked_cars_on_sidewalk": "parked_cars_on_sidewalk",
+    "closed_storefronts": "closed_storefronts",
+    "parked_car_on_sidewalk": "parked_car_on_sidewalk",
+    "trash_bins_outside": "trash_bins_outside",
+    "parked_car_in_no_parking_zone": "parked_car_in_no_parking_zone",
+    "overhanging_cable": "overhanging_cable",
+    "cluttered_parking": "cluttered_parking",
+    "overloaded_parking": "overloaded_parking",
+    "building_scaffolding": "building_scaffolding",
+    "obscured_view": "obscured_view",
+    "potential_traffic_congestion": "potential_traffic_congestion",
+    "overcrowded_signage": "overcrowded_signage",
+    "overhead_wires": "overhead_wires",
+    "pedestrian_activity": "pedestrian_activity",
+    "parked_vehicle_on_sidewalk": "parked_vehicle_on_sidewalk",
+    "tree_shadows": "tree_shadows",
+    "trees_block_view": "trees_block_view",
+    "buildings_with_wear": "buildings_with_wear",
+    "cluttered_entryway": "cluttered_entryway",
+    "parked_vehicle_obstructing_pavement": "parked_vehicle_obstructing_pavement",
+    "closed_restaurant": "closed_restaurant",
+    "cluttered_parking_spaces": "cluttered_parking_spaces",
+    "graffiti_on_container": "graffiti_on_container",
+    "stop_sign_missing": "stop_sign_missing",
+    "motorcycle_blocked_entry": "motorcycle_blocked_entry",
+    "graffiti_on_storefront": "graffiti_on_storefront",
+    "traffic_light_missing": "traffic_light_missing",
+    "parked_vehicle": "parked_vehicle",
+    "trash_bins": "trash_bins",
+    "tree_obscuring_view": "tree_obscuring_view",
+    "parked_cars_blocking_access": "parked_cars_blocking_access",
+    "garage_door_closed": "garage_door_closed",
+    "window_covered": "window_covered",
+    "parked_cars_obstructing_view": "parked_cars_obstructing_view",
+    "trees_obscuring_view": "trees_obscuring_view",
+    "shadow_casting_trees": "shadow_casting_trees",
+    "tree_overhanging_curb": "tree_overhanging_curb",
+    "boarded_up_windows": "boarded_up_windows",
+    "graffiti_on_facade": "graffiti_on_facade",
+    "obstructed_pedestrian_path": "obstructed_pedestrian_path",
+    "debris_scattered": "debris_scattered",
+    "obstructed_view": "obstructed_view",
+    "overhanging_trees": "overhanging_trees",
+    "parked_cars_in_front": "parked_cars_in_front",
+    "fence_needs_maintenance": "fence_needs_maintenance",
+    "cluttered_storefronts": "cluttered_storefronts",
+    "parking_issues": "parking_issues",
+    "garbage_on_sidewalk": "garbage_on_sidewalk",
+    "cluttered_storefront": "cluttered_storefront",
+    "dumpster_on_sidewalk": "dumpster_on_sidewalk",
+    "traffic_lights": "traffic_lights",
+    "closed_windows": "closed_windows",
+    "trees_blocking_sidewalks": "trees_blocking_sidewalks",
+    "over_parking": "over_parking",
+    "parked_cars_obstructing_sightline": "parked_cars_obstructing_sightline",
+    "narrow_streets": "narrow_streets",
+    "overcrowded_parking": "overcrowded_parking",
+    "building_wear": "building_wear",
+    "building_condition": "building_condition",
+    "overhanging_roof": "overhanging_roof",
+    "poor_pavement": "poor_pavement",
+    "building_awning": "building_awning",
+    "trees_blocking_view": "trees_blocking_view",
+    "tree_trunk_in_pavement": "tree_trunk_in_pavement",
+    "potential_pavement_wear": "potential_pavement_wear",
+    "overhanging_wires": "overhanging_wires",
+    "cracked_wall": "cracked_wall",
+    "vegetation_growth": "vegetation_growth",
+    "parked_cars_block_view": "parked_cars_block_view",
+    "tree_trunk_in_foreground": "tree_trunk_in_foreground",
+    "wall_wear": "wall_wear",
+    "orange_cone_on_sidewalk": "orange_cone_on_sidewalk",
+    "fire_hydrant_missing_cap": "fire_hydrant_missing_cap",
+    "tree_trunk_on_sidewalk": "tree_trunk_on_sidewalk",
+    "overgrown_hedges": "overgrown_hedges",
+    "dirty_fence": "dirty_fence",
+    "cluttered_parking_area": "cluttered_parking_area",
+    "parked_cars_obstructing_traffic": "parked_cars_obstructing_traffic",
+    "garbage_container_left_unattended": "garbage_container_left_unattended",
+    "green_bin_on_sidewalk": "green_bin_on_sidewalk",
+    "tree_root_protrusion": "tree_root_protrusion",
+    "construction_barriers": "construction_barriers",
+    "no_entry_sign": "no_entry_sign",
+    "vegetation_overgrowth": "vegetation_overgrowth",
+    "broken_pavement": "broken_pavement",
+    "unsecured_garage_doors": "unsecured_garage_doors",
+    "utility_poles_on_sidewalk": "utility_poles_on_sidewalk",
+    "trees_along_sidewalk": "trees_along_sidewalk",
+    "uneven_curb": "uneven_curb",
+    "broken_sidewalk_section": "broken_sidewalk_section",
+    "overhanging_object": "overhanging_object",
+    "potential_debris": "potential_debris",
+    "construction_scaffolding": "construction_scaffolding",
+    "unpainted_tree_trunks": "unpainted_tree_trunks",
+    "trash_bins_missing_labels": "trash_bins_missing_labels",
+    "utility_poles": "utility_poles",
+    "missing_curb_stones": "missing_curb_stones",
+    "parking_density_high": "parking_density_high",
+    "curb_too_close_to_cars": "curb_too_close_to_cars",
+    "parked_cars_too_close_to_road": "parked_cars_too_close_to_road",
+    "utility_poles_close_to_road": "utility_poles_close_to_road",
+    "trees_casting_shadows": "trees_casting_shadows",
+    "missing_curb": "missing_curb",
+    "parked_vehicle_blockage": "parked_vehicle_blockage",
+    "tree_overhanging": "tree_overhanging",
+    "shade_issues": "shade_issues",
+    "sunlight_blockage": "sunlight_blockage",
+    "open_gate": "open_gate",
+    "debris_on_road": "debris_on_road",
+    "broken_glass_on_ground": "broken_glass_on_ground",
+    "wet_road_surface": "wet_road_surface",
+    "overcast_weather": "overcast_weather",
+    "road_signs_missing": "road_signs_missing",
+    "scaffolding_on_building": "scaffolding_on_building",
+    "empty_right_side": "empty_right_side",
+    "parked_cars_blocking_traffic": "parked_cars_blocking_traffic",
+    "no_crosswalk": "no_crosswalk",
+    "construction_barrier": "construction_barrier",
+    "parked_cars_along_both_sides": "parked_cars_along_both_sides",
+    "vegetation_encroachment": "vegetation_encroachment",
+    "overgrown_grass": "overgrown_grass",
+    "potential_litter": "potential_litter",
+    "potential_traffic_flow": "potential_traffic_flow",
+    "poor_signal_strength": "poor_signal_strength",
+    "poor_road_markings": "poor_road_markings",
+    "overhead_cable_management": "overhead_cable_management",
+    "trash_bins_on_sidewalk": "trash_bins_on_sidewalk",
+    "pedestrian_barrier": "pedestrian_barrier",
+    "debris_on_sidewalk": "debris_on_sidewalk",
+    "worn_sidewalk": "worn_sidewalk",
+    "poor_road_surface": "poor_road_surface",
+    "parked_cars_alongside_road": "parked_cars_alongside_road",
+    "shadow_cast_by_trees": "shadow_cast_by_trees",
+    "parked_car_obstructing_view": "parked_car_obstructing_view",
+    "misaligned_signage": "misaligned_signage",
+    "overlapping_cables": "overlapping_cables",
+    "car_obstructing_view": "car_obstructing_view",
+    "graffiti_on_windows": "graffiti_on_windows",
+    "broken_windows": "broken_windows",
+    "parked_vehicles_on_sidewalk": "parked_vehicles_on_sidewalk",
+    "cracked_paint": "cracked_paint",
+    "broken_window": "broken_window",
+    "cluttered_sidewalk": "cluttered_sidewalk",
+    "cluttered_curb": "cluttered_curb",
+    "window_missing_covering": "window_missing_covering",
+    "parked_cars_along_road": "parked_cars_along_road",
+    "utility_poles_along_road": "utility_poles_along_road",
+    "wet_pavement": "wet_pavement",
+    "parked_car_near_building": "parked_car_near_building",
+    "missing_fencing": "missing_fencing",
+    "exposed_concrete": "exposed_concrete",
+    "missing_elements": "missing_elements",
+    "scooter_on_sidewalk": "scooter_on_sidewalk",
+    "parked_vehicle_obstructing_entry": "parked_vehicle_obstructing_entry",
+    "cluttered_power_lines": "cluttered_power_lines",
+    "barred_windows": "barred_windows",
+    "damaged_paint": "damaged_paint",
+    "worn_fence": "worn_fence",
+    "overhead_power_lines": "overhead_power_lines",
+    "parked_motorcycle": "parked_motorcycle",
+    "parked_cars_block_perspective": "parked_cars_block_perspective",
+    "broken_fencing": "broken_fencing",
+    "abandoned_debris": "abandoned_debris",
+    "parked_car_block_view": "parked_car_block_view",
+    "overhanging_tree_branches": "overhanging_tree_branches",
+    "poor_signage": "poor_signage",
+    "trees_blocking_sidewalk": "trees_blocking_sidewalk",
+    "overhanging_railing": "overhanging_railing",
+    "graffiti_on_window": "graffiti_on_window",
+    "reflective_surface_issues": "reflective_surface_issues",
+    "traffic_light": "traffic_light",
+    "tree_shadows_on_pavement": "tree_shadows_on_pavement",
+    "overexposed_image": "overexposed_image",
+    "poor_awning_condition": "poor_awning_condition",
+    "narrow_road": "narrow_road",
+    "unlevel_pavement": "unlevel_pavement",
+    "potential_safety_concern": "potential_safety_concern",
+    "potential_littering": "potential_littering",
+    "dry_vegetation": "dry_vegetation",
+    "potential_missing_road_markings": "potential_missing_road_markings",
+    "overfilled_trash_bin": "overfilled_trash_bin",
+    "overhanging_foliage": "overhanging_foliage",
+    "shopfront_wear": "shopfront_wear",
+    "covered_car": "covered_car",
+    "tree_trunk_covered": "tree_trunk_covered",
+    "cluttered_area": "cluttered_area",
+    "tree_overhanging_road": "tree_overhanging_road",
+    "poor_litter_control": "poor_litter_control",
+    "graffiti_on_fence": "graffiti_on_fence",
+    "potential_debris_on_sidewalk": "potential_debris_on_sidewalk",
+    "parked_car_covered": "parked_car_covered",
+    "overcrowded_shops": "overcrowded_shops",
+    "trees_obstructing_sidewalk": "trees_obstructing_sidewalk",
+    "overhanging_vegetation": "overhanging_vegetation",
+    "poor_sidewalk_lighting": "poor_sidewalk_lighting",
+    "overexposed_areas": "overexposed_areas",
+    "shadow_coverage": "shadow_coverage",
+    "cluttered_sidewalks": "cluttered_sidewalks",
+    "parked_cars_blocking_view": "parked_cars_blocking_view",
+    "trash_bin_on_curb": "trash_bin_on_curb",
+    "slight_overgrowth": "slight_overgrowth",
+    "tree_branches_overhanging": "tree_branches_overhanging",
+    "obstructed_view_by_trees": "obstructed_view_by_trees",
+    "peeling_paint": "peeling_paint",
+    "poor_visibility": "poor_visibility",
+    "littered_area": "littered_area",
+    "graffiti_on_bins": "graffiti_on_bins",
+    "parked_car_obstructing_pavement": "parked_car_obstructing_pavement",
+    "cluttered_balconies": "cluttered_balconies",
+    "parked_vehicles": "parked_vehicles",
+    "potential_electrical_hazard": "potential_electrical_hazard",
+    "overgrown_vegetation_right_side": "overgrown_vegetation_right_side",
+    "stop_sign_obscured_by_trees": "stop_sign_obscured_by_trees",
+    "garage_cover_missing": "garage_cover_missing",
+    "parked_cars_too_close_to_curbs": "parked_cars_too_close_to_curbs",
+    "trash_bins_out_of_place": "trash_bins_out_of_place",
+    "building_balconies": "building_balconies",
+    "uneven_lighting": "uneven_lighting"
+  }
+}
